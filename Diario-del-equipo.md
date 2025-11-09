@@ -11,7 +11,7 @@ Asignatura: Evolución y gestión de la configuración
 - [Miranda Balastegui, Iván](https://github.com/Ivanmbus)
 - [Aguilar Morcillo, Marta](https://github.com/MartaAguilarMorcillo)
 - [Gutiérrez González, Candela Jazmín](https://github.com/candeegtz)
-- [Chávez Malavé, Luui Emmanuel] (https://github.com/luisemmanuelchavezm)
+- [Chávez Malavé, Luis Emmanuel](https://github.com/luisemmanuelchavezm
 
 ---
 
