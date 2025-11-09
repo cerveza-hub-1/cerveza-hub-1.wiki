@@ -5,13 +5,13 @@ Asignatura: Evolución y gestión de la configuración
 
 ---
 
-## Miembros del grupo (en orden alfabético según apellido)
-- [Fernández Chica, Cristina](https://github.com/Cristinafernandezchica)
-- [Amo Sánchez, Ángel](https://github.com/AngelAmoSanchez)
-- [Miranda Balastegui, Iván](https://github.com/Ivanmbus)
+## Miembros del grupo
 - [Aguilar Morcillo, Marta](https://github.com/MartaAguilarMorcillo)
+- [Amo Sánchez, Ángel](https://github.com/AngelAmoSanchez)
+- [Chávez Malavé, Luis Emmanuel](https://github.com/luisemmanuelchavezm)
+- [Fernández Chica, Cristina](https://github.com/Cristinafernandezchica)
 - [Gutiérrez González, Candela Jazmín](https://github.com/candeegtz)
-- [Chávez Malavé, Luis Emmanuel](https://github.com/luisemmanuelchavezm
+- [Miranda Balastegui, Iván](https://github.com/Ivanmbus)
 
 ---
 
