@@ -1,16 +1,17 @@
-# Nombre del proyecto
-Grupo X (1, 2 o 3 según corresponda)  
-Curso escolar: 2024/2025  
+# cerveza-hub-1
+Grupo 2  
+Curso escolar: 2025/2026  
 Asignatura: Evolución y gestión de la configuración
 
 ---
 
 ## Miembros del grupo (en orden alfabético según apellido)
-- [Apellido, Nombre](https://github.com/usuario1)
-- [Apellido, Nombre](https://github.com/usuario2)
-- [Apellido, Nombre](https://github.com/usuario3)
-- [Apellido, Nombre](https://github.com/usuario4)
-- [Apellido, Nombre](https://github.com/usuario5)
+- [Fernández Chica, Cristina](https://github.com/Cristinafernandezchica)
+- [Amo Sánchez, Ángel](https://github.com/AngelAmoSanchez)
+- [Miranda Balastegui, Iván](https://github.com/Ivanmbus)
+- [Aguilar Morcillo, Marta](https://github.com/MartaAguilarMorcillo)
+- [Gutiérrez González, Candela Jazmín](https://github.com/candeegtz)
+- [Chávez Malavé, Luui Emmanuel] (https://github.com/luisemmanuelchavezm)
 
 ---
 
@@ -25,7 +26,7 @@ Asignatura: Evolución y gestión de la configuración
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
-### ACTA 2024-01
+### ACTA 2025-01
 *Usar el formato año-identificador (ej. 2024-01) para numerar el acta. La primera debe incluir el acta fundacional.*
 
 - Asistentes: A, B, C  
@@ -36,7 +37,7 @@ Asignatura: Evolución y gestión de la configuración
 
 ---
 
-### ACTA 2024-02
+### ACTA 2025-02
 - Asistentes: A, B, C  
 - Acuerdos tomados:
   - Acuerdo 2024-02-01: [Descripción del acuerdo]
