@@ -4,7 +4,7 @@
 - Grupo: 2
 - Año académico: 2025/26
 
-# Miembros del eqipo
+# Miembros del equipo
 
 - [Aguilar Morcillo, Marta](https://github.com/MartaAguilarMorcillo)
 - [Amo Sánchez, Ángel](https://github.com/AngelAmoSanchez)
