@@ -16,4 +16,4 @@
 # Links de interés
 
 - [Link a la aplicación desplegada en Render](https://cerveza-hub-1.onrender.com/)
-- [Link a la imagen de Docker](https://hub.docker.com/repository/docker/ivamirbal/cerveza-hub/general)
+- [Link a la imagen de Docker](https://hub.docker.com/r/ivamirbal/cerveza-hub/tags)
