@@ -27,19 +27,24 @@ Asignatura: Evolución y gestión de la configuración
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 
 ### ACTA 2025-01
-*Usar el formato año-identificador (ej. 2024-01) para numerar el acta. La primera debe incluir el acta fundacional.*
 
-- Asistentes: A, B, C  
+- Asistentes: Marta Aguilar Morcillo, Ángel Amo Sánchez, Luis Emmanuel Chávez Malavé, Cristina Fernández Chica, Candela Jazmín Gutiérrez González, Iván Miranda Balastegui.
 - Acuerdos tomados:
-  - Acuerdo 2024-01-01: [Descripción del acuerdo]
-  - Acuerdo 2024-01-02: [Descripción del acuerdo]
-  - ...
+  - Acuerdo 2025-10-19: Redacción del acta fundacional.
 
 ---
 
 ### ACTA 2025-02
-- Asistentes: A, B, C  
+- Asistentes: Marta Aguilar Morcillo, Ángel Amo Sánchez, Luis Emmanuel Chávez Malavé, Cristina Fernández Chica, Candela Jazmín Gutiérrez González, Iván Miranda Balastegui.
 - Acuerdos tomados:
-  - Acuerdo 2024-02-01: [Descripción del acuerdo]
-  - Acuerdo 2024-02-02: [Descripción del acuerdo]
-  - ...
+  - Acuerdo 2025-10-23: Acuerdo entre los participantes del proyecto en el reparto de tareas en el M2.
+
+---
+
+### ACTA 2025-03
+- Asistentes: Luis Emmanuel Chávez Malavé, Candela Jazmín Gutiérrez González.
+- Acuerdos tomados:
+  - Acuerdo 2025-10-27: Política de soliciud de cambios. Se indican los atributos de una solicitud de cambio, el flujo de trabajo y la gestión de incidencias.
+
+---
+
