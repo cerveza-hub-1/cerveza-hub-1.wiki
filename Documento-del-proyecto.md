@@ -12,7 +12,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 [Fernández Chica, Cristina](https://github.com/Cristinafernandezchica) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Gutiérrez González, Candela Jazmín](https://github.com/candeegtz) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Miranda Balastegui, Iván](https://github.com/Ivanmbus) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve | H (X)/M(Y)/L(Z) |
+**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve | H/M/L |
 
 ## Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
