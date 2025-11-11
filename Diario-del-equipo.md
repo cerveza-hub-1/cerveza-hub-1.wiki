@@ -18,9 +18,9 @@ Asignatura: Evolución y gestión de la configuración
 ## Resumen de total de reuniones empleadas en el equipo
 - Total de reuniones: TR  
 - Total de reuniones presenciales: TRP  
-- Total de reuniones virtuales: TRV  
+- Total de reuniones virtuales: 3
 - Tiempo total en reuniones presenciales: TTRP  
-- Tiempo total en reuniones virtuales: TTRV
+- Tiempo total en reuniones virtuales: 1 hora.
 
 ---
 
