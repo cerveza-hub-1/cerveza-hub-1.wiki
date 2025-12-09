@@ -19,3 +19,4 @@
 - [Link a la imagen de Docker](https://hub.docker.com/r/ivamirbal/cerveza-hub/tags)
 - [Link para solicitudes de cambio, incidencias, etc.](https://docs.google.com/forms/d/e/1FAIpQLScwQkqQGxynOu-uB2ipcGayPQxH8K4aOa9jgo-Pb96t1WEEUg/viewform)
 - [Link al Jira del equipo](https://candeegtz.atlassian.net/jira/software/projects/CH/boards/1)
+- [Link al GitHub Project del equipo](https://github.com/orgs/cerveza-hub-1/projects/1/views/1)
