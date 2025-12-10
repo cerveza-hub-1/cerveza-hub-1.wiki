@@ -51,4 +51,4 @@ Asignatura: Evolución y gestión de la configuración
 ### ACTA 2025-04
 - Asistentes: Iván Miranda Balastegui, Cristina Fernández Chica, Ángel Amo Sánchez, Luis Emmanuel Chávez Malavé y Candela Jazmín Gutiérrez González.
 - Acuerdos tomados:
-  - Acuerdo 2025-12-04: Separación de los equipos en proyectos individuales por el bien de ambos equipos, pues que el equipo considera complicado continuar la unión con el tiempo disponible hasta la entrega.
+  - Acuerdo 2025-12-04: Separación de los equipos en proyectos individuales por el bien de ambos equipos, pues el equipo considera que es demasiado arriesgado continuar la unión con el tiempo disponible hasta la entrega.
