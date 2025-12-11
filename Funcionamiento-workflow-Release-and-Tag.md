@@ -19,7 +19,7 @@ Para el versionado se utiliza el esquema `SemVer2`que sigue el formato `MAJOR.MI
 Cada una de estas versiones saltan sgún los commits realizados durante el desarrollo de la nueva versión, de la siguiente manera:
 * **feat**: incrementa **MINOR**.
 * **fix**: incrementa **PATCH**.
-* **BREAKING CHANGE:**: incrementa **MAJOR**. En este caso `BREAKING CHANGE` se debe poner en el pie de la descripción de algún commit para que el cambio de MAJOR se haga efectivo.
+* **BREAKING CHANGE**: incrementa **MAJOR**. En este caso `BREAKING CHANGE:` se debe poner en el pie de la descripción de algún commit para que el cambio de MAJOR se haga efectivo.
 
 
 
