@@ -14,7 +14,7 @@ Este commit tendrá siempre el formato `chore(release): <versión_actual> → <n
 Para el versionado se utiliza el esquema `SemVer2`que sigue el formato `MAJOR.MINOR.PATCH`.
 * **MAJOR**: se incrementa cuando hay cambios incompatibles con versiones anteriores. Ejemplo: `2.0.0 → 3.0.0`
 * **MINOR**: se incrementa cuando se añaden funcionalidades nuevas de forma retrocompatible. Ejemplo: `3.0.0` → `3.1.0`
-* **PATCH**: se incrementa cuando se corrigen errores o se hacen mejoras menores sin romper compatibilidad. Ejemplo: `3.1.0` → `3.1.1
+* **PATCH**: se incrementa cuando se corrigen errores o se hacen mejoras menores sin romper compatibilidad. Ejemplo: `3.1.0` → `3.1.1`
 
 Cada una de estas versiones saltan sgún los commits realizados durante el desarrollo de la nueva versión, de la siguiente manera:
 * **feat**: incrementa **MINOR**.
