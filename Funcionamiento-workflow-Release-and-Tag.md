@@ -23,4 +23,4 @@ Cada una de estas versiones saltan sgún los commits realizados durante el desar
 
 
 
-Este workflow se ha tomado de un proyecto realizado previamente [Petclinic](https://github.com/gii-is-psg2/psg2-2425-g5-511), durante el tercer curso del grado, en la asignatura PSG2. Se le han realizado ligeras modificaciones para el funcionamiento en el proyecto.
+Este workflow se ha tomado de un proyecto realizado previamente [Petclinic](https://github.com/gii-is-psg2/psg2-2425-g5-511) (en el que participó uno de los miembros del actual equipo), durante el tercer curso del grado, en la asignatura PSG2. Se le han realizado ligeras modificaciones para el funcionamiento en el proyecto.
