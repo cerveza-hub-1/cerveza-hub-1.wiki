@@ -11,8 +11,7 @@ Ver perfil | HH | XX |
 
 |Funcionalidad | Número de Tests | Tipos de Test | 
 ------------- | ------------- | ------------- |
-2FA | 29 | Unitarios | 
+2FA | 45 | Unitarios | 
 2FA | 14 | Selenium | 
-2FA | 2 | Locust | 
-Ver perfil | HH | XX | 
+2FA | HH | Locust | 
 **TOTAL** | tHH  | - | 
