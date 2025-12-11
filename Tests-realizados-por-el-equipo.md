@@ -3,6 +3,7 @@
 |Funcionalidad | Número de Tests | Tipos de Test | 
 ------------- | ------------- | ------------- |
 Fakenodo | 29 | Unitarios / Selenium | 
+Zenodo | 29 | Unitarios | 
 Ver perfil | HH | XX | 
 **TOTAL** | tHH  | - | 
 
