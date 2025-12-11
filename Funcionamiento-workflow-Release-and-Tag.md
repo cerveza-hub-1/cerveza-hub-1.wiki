@@ -10,6 +10,8 @@ En un primer momento, este commit a main estaba configurado para que lo hiciese 
 
 Este commit tendrá siempre el formato `chore(release): <versión_actual> → <nueva_versión>` y, excepto uno de ellos, todos irán a nombre de usuario `Cristinafernandezchica.
 
+En caso de que el último commit sea el que marca la release y tag (`chore(release)`), este workflow se marcará como `Skipped` para evitar la generación de un bucle infinito.
+
 ### Versionado
 Para el versionado se utiliza el esquema `SemVer2`que sigue el formato `MAJOR.MINOR.PATCH`.
 * **MAJOR**: se incrementa cuando hay cambios incompatibles con versiones anteriores. Ejemplo: `2.0.0 → 3.0.0`
