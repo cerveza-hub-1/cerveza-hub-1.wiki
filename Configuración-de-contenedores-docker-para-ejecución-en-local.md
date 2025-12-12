@@ -22,7 +22,7 @@ FERNET_KEY= la_fernet_key
 FAKENODO_URL="http://localhost:5000/fakenodo/api/records"
 ```
 
-Asegúrate de reemplazar `tu_base_de_datos` y `tu_base_de_datos_test` por los nombres reales de tus bases de datos locales.
+Asegúrate de reemplazar `tu_base_de_datos`,`tu_base_de_datos_test`, uvlhubdb_user, uvlhubdb_password, uvlhubdb_root_password por los nombres reales de tus bases de datos locales.
 
 ---
 
