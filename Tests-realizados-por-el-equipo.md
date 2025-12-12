@@ -15,4 +15,4 @@ Ver perfil | HH | XX |
 2FA | 45 | Unitarios | 
 2FA | 14 | Selenium | 
 2FA | 13 | Locust | 
-**TOTAL** | 72  | - | 
+**TOTAL** | 72  | Módulos Auth y Profile | 
