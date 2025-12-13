@@ -72,7 +72,7 @@ Por último, para la configuración del entorno de desarrollo se debe clonar el 
 ## Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+## Visión global del proceso de desarrollo (1.500 palabras aproximadamente) ESTOY EN ELLO
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
