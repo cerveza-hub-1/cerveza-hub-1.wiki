@@ -69,6 +69,8 @@ Para la resolución de estas y otras incidencias técnicas, se han mantenido com
 
 Por último, para la configuración del entorno de desarrollo se debe clonar el repositorio oficial desde GitHub y seguir las instrucciones detalladas en la documentación de instalación, configurando las dependencias y servicios requeridos. El proyecto ha demostrado la efectividad de combinar metodologías ágiles con distintas tecnologías útiles para el desarrollo del proyecto.
 
+[Índice](#índice)
+
 # 4. Descripción del sistema (1.500 palabras aproximadamente) ESTOY EN ELLO
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
@@ -92,6 +94,8 @@ Para el manejo y seguimiento de estas tareas se han utilizado dos herramientas K
 
 Este sistema nos ha permitido realizar una clasificación y priorización de las tareas de forma organizada, facilitando la realización de las tareas necesarias lo antes posible, evitando bloqueos de tareas en el proyecto.
 
+[Índice](#índice) / [Descripción del sistema](#4-descripción-del-sistema)
+
 ## 4.2 Políticas del equipo 
 
 ### 4.2.1 Política de Issues
@@ -107,7 +111,7 @@ A continuación, se va a explicar como funciona cada uno de estos apartados del 
 Al seleccionar esta opción en el formulario, se plantean las siguientes cuestiones:
   * **Resumen**: Para especificar un resumen de la incidencia detectada. Esto será el título de la issue que se creará en los tableros kanban del equipo.
   * **¿Cómo reproducir la incidencia?**: Para describir con detalle cómo reproducir en la aplicación la incidencia que se ha detectado. Esto formará parte de la descripción de la issue.
-  * **¿Qué esperabas obtener? ¿Qué obtuviste?: Para describir lo que se esperaba obtener al reproducir los pasos indicados anteriormente y lo que realmente ocurrió al reproducirlos. Esto formará parte de la descripción de la issue.
+  * **¿Qué esperabas obtener? ¿Qué obtuviste?**: Para describir lo que se esperaba obtener al reproducir los pasos indicados anteriormente y lo que realmente ocurrió al reproducirlos. Esto formará parte de la descripción de la issue.
   * **¿Qué versión de nuestro producto usabas y que sistema operativo tienes?**: Para saber si es un problema de versiones del producto o sistema.
   * **Información adicional**: Para información adicional que se quiera aportar en referencia a la incidencia detectada. Esto formará parte de la descripción de la issue.
 
@@ -130,7 +134,65 @@ Al seleccionar esta opción en el formulario, se plantean las siguientes cuestio
 
 Para las opciones `Incidencia técnica`, `Solicitud de cambio` e `Issue interna`, se generará una issue automáticamente en ambos tableros al enviar el formulario. Esta, en caso de ser una solicitud de cambio o una incidencia que provenga de alguien externo al equipo de mantenimiento del proyecto, se valorará su realización o no. Luego, se priorizará mediante etiquetas y se asignará a un miembro del equipo lo antes posible para su implementación.
 
+[Índice](#índice) / [Políticas del equipo](#42-políticas-del-equipo)
+
 ### 4.2.2 Política de ramas
+El repositorio sigue la estructura de reamas EGC Flow para el desarrollo del proyecto.
+
+#### Ramas principales
+En el proyecto existen dos ramas principales:
+* **`main`**: Que es la rama por defecto del proyecto, aquella que representa la versión activa de la aplicación. Con ella se hacen las releases y el despliegue continuo de producción.
+* **`trunk`**: Representa la rama para la integración continua del proyecto. A partir de ella se despliega la versión de preproducción de la aplicación para realizar las comprobaciones previas al merge en main.
+
+#### Ramas de funcionalidad
+Las ramas de funcionalidad se crean para realizar tareas específcas. Estas siguen la siguiente nomenclatura: 
+  * **`feature_<tarea a implementar>`**: se pueden utilizar tantas `_` como sean necesarias, siempre y cuando no se generen nombres ilegibles, con esto se pretende dar a entender qué se está realizando en la rama correspondiente.
+
+Es importante que las ramas empiecen por `feature_` para la ejecución de determinados workflows.
+
+Cabe destacar que en el proyecto existe una rama llamada `upstream-history` para la actualización del proyecto con los cambios del proyecto original, es decir, del proyecto del que se ha realizado este fork.
+
+[Índice](#índice) / [Políticas del equipo](#42-políticas-del-equipo)
+
+### 4.2.3 Política de commits
+
+#### Estructura de los commits
+Los commits deben seguir la siguiente estructura:
+
+`<tipo>: <descripción de lo que se añade>`
+
+Después del tipo de commit, de forma opcional, se puede incluir entre paréntesis el módulo o componente al que afecta el cambio de la siguiente forma:
+
+`<tipo>(<módulo>): <descripción de lo que se añade>`
+
+#### Tipos de commits
+
+* **feat**: Para añadir nuevas funcionalidades.
+* **fix**: Para la corrección de errores.
+* **chore**: Para mantenimiento de despliegue.
+* **refactor**: Para cambios en el código que no alteran ninguna funcionalidad.
+* **docs**: Para documentación del proyecto.
+* **test**: Para añadir tests.
+* **style**: Para formateo de código o mejoras de legibilidad.
+
+[Índice](#índice) / [Políticas del equipo](#42-políticas-del-equipo)
+
+## 4.3 Relación con los subsistemas
+
+El proyecto Cerveza Hub 1 interactúa con determinados subsistemas que complementan sus funcionalidades. Aquellos subsistemas que se incluyen son:
+
+* **GitHub Actions**: Para la automatización de los despliegues, pruebas, release e integración continua (CI/CD). Los workflows configurados en GitHub Actions nos permiten pasar cada cambio en el código por distintos validadores antes de su integración en la rama principal del proyecto.
+* **Codacy** Esta herramienta realiza el análisis estático del código para asegurar que se cumplen los estándares de calidad. Ayuda a identificar errores potenciales y mejorar la legibilidad del código junto con su mantenibilidad.
+* **Fakenodo API**: Proporciona una simulación de Zenodo para facilitar la experimentación con la aplicación sin hacer uso del servicio real. Este está implementado de forma interna en el proyecto.
+* **Render**: Es la herramienta que hemos utilizado para el despliegue de la aplicación en sus fases de producción y pre producción.
+* **Docker**: Para la construcción de las imágenes a partir de las cuales se ha desplegado la aplicación.
+* **Google Forms y Zapier**: Para la automatización de la creación de issues en ambos tableros (Jira y GitHub Project).
+
+Además, aunque el equipo ha utilizado la instalación manual para el desarrollo del proyecto, se han configurado la instalación con **Docker** y con **Vagrant**.
+
+[Índice](#índice)
+
+## 4.4 Cambios realizados
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
