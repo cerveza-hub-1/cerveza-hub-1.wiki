@@ -95,7 +95,42 @@ Este sistema nos ha permitido realizar una clasificación y priorización de las
 ## 4.2 Políticas del equipo 
 
 ### 4.2.1 Política de Issues
+Para la gestión de las issues en el proyecto, se ha creado un formulario que genera las issus automáticamente en Jira y en GitHub Project a la vez. El formulario se encuentra disponible en el siguiente [enlace](https://docs.google.com/forms/d/e/1FAIpQLScwQkqQGxynOu-uB2ipcGayPQxH8K4aOa9jgo-Pb96t1WEEUg/viewform). Este formulario tiene distintos tipos de solicitudes, en función de la característica principal de las issue que se quiere crear, las categorías de solicitud son:
+    * **Incidencia técnica**: Para incidencias detectadas durante el uso del producto.
+    * **Solicitud de cambio**: Para peticiones de cambio en el proyecto. Esto está pensado para los clientes que usen el producto.
+    * **Consulta general**: Para consultar preguntas frecuentes al equipo en cuanto al sistema desplegado. Pensado para usuarios futuros.
+    * **Issue interna**: Para issues que el equipo quiera crear internamente que no sean necesariamente errores en la aplicación.
 
+A continuación, se va a explicar como funciona cada uno de estos apartados del formulario:
+
+#### Incidencia técnica
+Al seleccionar esta opción en el formulario, se plantean las siguientes cuestiones:
+  * **Resumen**: Para especificar un resumen de la incidencia detectada. Esto será el título de la issue que se creará en los tableros kanban del equipo.
+  * **¿Cómo reproducir la incidencia?**: Para describir con detalle cómo reproducir en la aplicación la incidencia que se ha detectado. Esto formará parte de la descripción de la issue.
+  * **¿Qué esperabas obtener? ¿Qué obtuviste?: Para describir lo que se esperaba obtener al reproducir los pasos indicados anteriormente y lo que realmente ocurrió al reproducirlos. Esto formará parte de la descripción de la issue.
+  * **¿Qué versión de nuestro producto usabas y que sistema operativo tienes?**: Para saber si es un problema de versiones del producto o sistema.
+  * **Información adicional**: Para información adicional que se quiera aportar en referencia a la incidencia detectada. Esto formará parte de la descripción de la issue.
+
+#### Solicitud de cambio
+Al seleccionar esta opción en el formulario, se plantean las siguientes cuestiones:
+  * **Resumen**: Para especificar un resumen de la incidencia detectada. Esto será el título de la issue que se creará en los tableros kanban del equipo.
+  * **Explique el motivo del cambio**: Para describir la razón por la que se quiere realizar el cambio que se va a describir a continuación. Esto formará parte de la descripción de la issue.
+  * **Detalle qué cambio deseas proponer**: Para detallar el cambio que se quiere pedir como implementación en la aplicación. Esto formará parte de la descripción.
+
+#### Issue interna
+Al seleccionar esta opción, se plantearán las siguientes cuestiones:
+  * **Resumen**: Para especificar un resumen de la incidencia detectada. Esto será el título de la issue que se creará en los tableros kanban del equipo.
+  * **¿Con qué elementos, componentes o documentos está relacionado?**: Para saber con qué módulo de la aplicación está relacionada. Esto formará parte de la descripción de la issue
+  * **Trabajo a realizar**: Para describir qué se deberá realizar para la completitud de la tarea. Esto formará parte de la descripción de la issue.
+
+#### Consulta general
+Al seleccionar esta opción en el formulario, se plantean las siguientes cuestiones:
+  * **No puedo acceder a la aplicación**: Al acceder se le proporcionará una respuesta predeterminada que es "Probablemente sea por un mantenimiento de rutina, intenta ingresar en 30 minutos".
+  * **Tengo problemas con la descarga de datasets**: Al acceder a esta opción se le proporciona una respuesta predeterminada que es "El dataset puede estar deshabilitado temporalmente, intenta descargar otro similar".
+
+Para las opciones `Incidencia técnica`, `Solicitud de cambio` e `Issue interna`, se generará una issue automáticamente en ambos tableros al enviar el formulario. Esta, en caso de ser una solicitud de cambio o una incidencia que provenga de alguien externo al equipo de mantenimiento del proyecto, se valorará su realización o no. Luego, se priorizará mediante etiquetas y se asignará a un miembro del equipo lo antes posible para su implementación.
+
+### 4.2.2 Política de ramas
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
