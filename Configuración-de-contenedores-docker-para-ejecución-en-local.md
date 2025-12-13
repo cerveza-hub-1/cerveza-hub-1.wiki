@@ -33,7 +33,7 @@ Con Docker instalado, se deben ejecutar los siguientes comandos:
 ### Crear los contenedores
 
 ```bash
-docker compose -f ./docker/docker-compose.dev.yml --build
+docker compose -f ./docker/docker-compose.dev.yml build
 ```
 
 ### Levantar los contenedores
