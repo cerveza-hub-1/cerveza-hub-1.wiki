@@ -31,7 +31,7 @@ Está registrada como un secret a nivel de proyecto en GitHub y permite subir lo
 ```yaml
 FERNET_KEY: ${{ secrets.FERNET_KEY }}
 ```
-Esta variable de entorno es necesaria para el **work item relacionado con el doble factor de autenticación (2FA).**
+Esta variable de entorno es necesaria para el **work item de doble factor de autenticación (2FA).**
 
 Se utiliza para el cifrado/descifrado de información sensible dentro de la aplicación durante la ejecución de los tests y procesos automatizados.
 ### Instalación de dependencias
