@@ -18,7 +18,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificul
 Finalmente, no se ha realizado la integración con ningún equipo.
 
 # 3. Resumen ejecutivo
-Para el desarrollo del proyecto cerveza-hub-1, se ha empleado una metodología ágil para favorecer la colaboración de los miembros y la integración continua de nuevas funcionalidades. Este enfoque nos permite cumplir con los plazos definidos sin comprometer la calidad del proyecto, asegurando que el producto final responda a las expectativas del usuario. El trabajo se estructura en ciclos iterativos con hitos clave (M0, M1, M2 y M3), enfocándonos en cada uno de ellos en objetivos funcionales concretos. Las tareas se dividen en Work Items o WI asignadas al equipo. En nuestro caso, se gestionan visualmente mediante Jira y GitHub Project en columnas TODO, IN PROGRESS y DONE. Este sistema favorece la priorización, pues tenemos un sistema de etiquetas para ello, y promueve la comunicación sobre los avances en el proyecto.
+Para el desarrollo del proyecto cerveza-hub-1, se ha empleado una metodología ágil para favorecer la colaboración de los miembros y la integración continua de nuevas funcionalidades. Este enfoque nos permite cumplir con los plazos definidos sin comprometer la calidad del proyecto, asegurando que el producto final responda a las expectativas del usuario. El trabajo se estructura en ciclos iterativos con hitos clave (M0, M1, M2 y M3), enfocándonos en cada uno de ellos en objetivos funcionales concretos. Las tareas se dividen en Work Items o WI asignadas al equipo. En nuestro caso, se gestionan visualmente mediante Jira y GitHub Project en columnas TODO, IN PROGRESS, DONE y REJECTED. Este sistema favorece la priorización, pues tenemos un sistema de etiquetas para ello, y promueve la comunicación sobre los avances en el proyecto.
 
 La metodología ágil se implementa mediante iteraciones de diferentes duraciones, entre M1 y M2 tres semanas, y entre M2 y M3 un mes y medio. En este tiempo se ha realizado el desarrollo de todos los componentes del proyecto, utilizando como principales vías de comunicación entre el equipo Discord y WhatsApp. Además, se ha realizado una revisión continua de los tableros Kanban del equipo para llevar una organización clara y estructurada, repartiendo tareas por hacer entre los integrantes del equipo para evitar la acumulación de tareas.
 
@@ -50,11 +50,11 @@ En cuanto a las herramientas utilizadas para el desarrollo se hace uso de:
   
   **Workflows administrativos:**
   - `CD_release.yml`: Creación automática de releases y tags versionados
-  - `CI_ansible.yml`: Configuración y provisionamiento de entornos Vagrant
+  - `CI_ansible.yml`: Configuración y aprovisionamiento de entornos Vagrant
 
 * **Codacy**: para analizar estáticamente el código, garantizando estándares de calidad.
 * **Render**: para el despliegue de la aplicación en producción y preproducción a través de la imagen de **Docker**.
-* **Docker**: que encapsula la aplicación en contenedroes, garantizando la consistencia de la aplicación.
+* **Docker**: que encapsula la aplicación en contenedores, garantizando la consistencia de la aplicación.
 
 El desarrollo se realiza en **Visual Studio Code**, con extensiones para Python, análisis de código con **Flake8** y gestión de contenedores **Docker**. El sistema operativo base es **Ubuntu 22.04 o superior** para la compatibilidad con el proyecto. Como base de datos utilizamos **MariaDB** por su fácil integración con **Flask**, el framework que estructura la aplicación. Otras herramientas claves son **Selenium** (para pruebas de interfaz), **Docker** y **Vagrant** para entornos consistentes. El frontend utiliza Jinja2 para templates, complementado con JavaScript para interacciones dinámicas.
 
@@ -71,13 +71,12 @@ Por último, para la configuración del entorno de desarrollo se debe clonar el 
 
 [Índice](#índice)
 
-# 4. Descripción del sistema (1.500 palabras aproximadamente) ESTOY EN ELLO
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+# 4. Descripción del sistema
 
 ## 4.1 Metodología
 El proyecto está desarrollado siguiendo una metodología ágil que favorece la colaboración continua y la entrega progresiva de las distintas funcionalidades pedidas. Esto asegura la consecución de los objetivos establecidos para cada uno de los hitos del proyecto, manteniéndonos alineados con la calidad y las necesidades del usuario. El trabajo se ha organizado en iteraciones estructuradas en Milestones (M0, M1, M2 y M3). En cada uno de ellos se ha pretendido alcanzar las metas establecidas en la asignatura. Las funcionalidades están divididas, por tanto, en tareas manejables llamadas Work Items (WIs). Cada una de ellas se ha asignado a un miembro del equipo.
 
-Para el manejo y seguimiento de estas tareas se han utilizado dos herramientas Kanban, Jira y GitHub Project. Esta decisión de utilizar ambas herramientas está basada en facilitar la visualización de las tareas por parte del profesor o profesora a la hora de corregir el proyecto y de los compañeros en la realización de los seguimientos, pues aunque el equipo planteó en un principio utilizar únicamente Jira, consideramos que GitHub Project es de más fácil seguimiento para todos los interesados. Estos tableros están organizados en tres columnas `TODO`, `IN PROGRESS` y `DONE`. Dentro de estos tableros se utilizan distintas etiquetas que nos permiten clasificar las issues según su tipo y asignarles una prioridad. Las etiquetas de las que ha hecho uso el equipo son:
+Para el manejo y seguimiento de estas tareas se han utilizado dos herramientas Kanban, Jira y GitHub Project. Esta decisión de utilizar ambas herramientas está basada en facilitar la visualización de las tareas por parte del profesor o profesora a la hora de corregir el proyecto y de los compañeros en la realización de los seguimientos, pues aunque el equipo planteó en un principio utilizar únicamente Jira, consideramos que GitHub Project es de más fácil seguimiento para todos los interesados. Estos tableros están organizados en tres columnas `TODO`, `IN PROGRESS`, `DONE` Y `REJECTED`. Dentro de estos tableros se utilizan distintas etiquetas que nos permiten clasificar las issues según su tipo y asignarles una prioridad. Las etiquetas de las que ha hecho uso el equipo son:
   * **WIs_fáciles**: Para indicar que la tarea pertenece a una WIs clasificada con dificultad fácil en la asignatura.
   * **WIs_medias**: Para indicar que la tarea pertenece a una WIs clasificada con dificultad media en la asignatura.
   * **WIs_difíciles**: Para indicar que la tarea pertenece a una WIs clasificada con dificultad difícil en la asignatura.
@@ -109,7 +108,7 @@ A continuación, se va a explicar como funciona cada uno de estos apartados del 
 
 #### Incidencia técnica
 Al seleccionar esta opción en el formulario, se plantean las siguientes cuestiones:
-  * **Resumen**: Para especificar un resumen de la incidencia detectada. Esto será el título de la issue que se creará en los tableros kanban del equipo.
+  * **Resumen**: Para especificar un resumen de la incidencia detectada. Este será el título de la issue que se creará en los tableros kanban del equipo.
   * **¿Cómo reproducir la incidencia?**: Para describir con detalle cómo reproducir en la aplicación la incidencia que se ha detectado. Esto formará parte de la descripción de la issue.
   * **¿Qué esperabas obtener? ¿Qué obtuviste?**: Para describir lo que se esperaba obtener al reproducir los pasos indicados anteriormente y lo que realmente ocurrió al reproducirlos. Esto formará parte de la descripción de la issue.
   * **¿Qué versión de nuestro producto usabas y que sistema operativo tienes?**: Para saber si es un problema de versiones del producto o sistema.
@@ -117,13 +116,13 @@ Al seleccionar esta opción en el formulario, se plantean las siguientes cuestio
 
 #### Solicitud de cambio
 Al seleccionar esta opción en el formulario, se plantean las siguientes cuestiones:
-  * **Resumen**: Para especificar un resumen de la incidencia detectada. Esto será el título de la issue que se creará en los tableros kanban del equipo.
+  * **Resumen**: Para especificar un resumen de la incidencia detectada. Este será el título de la issue que se creará en los tableros kanban del equipo.
   * **Explique el motivo del cambio**: Para describir la razón por la que se quiere realizar el cambio que se va a describir a continuación. Esto formará parte de la descripción de la issue.
   * **Detalle qué cambio deseas proponer**: Para detallar el cambio que se quiere pedir como implementación en la aplicación. Esto formará parte de la descripción.
 
 #### Issue interna
 Al seleccionar esta opción, se plantearán las siguientes cuestiones:
-  * **Resumen**: Para especificar un resumen de la incidencia detectada. Esto será el título de la issue que se creará en los tableros kanban del equipo.
+  * **Resumen**: Para especificar un resumen de la incidencia detectada. Este será el título de la issue que se creará en los tableros kanban del equipo.
   * **¿Con qué elementos, componentes o documentos está relacionado?**: Para saber con qué módulo de la aplicación está relacionada. Esto formará parte de la descripción de la issue
   * **Trabajo a realizar**: Para describir qué se deberá realizar para la completitud de la tarea. Esto formará parte de la descripción de la issue.
 
@@ -132,12 +131,12 @@ Al seleccionar esta opción en el formulario, se plantean las siguientes cuestio
   * **No puedo acceder a la aplicación**: Al acceder se le proporcionará una respuesta predeterminada que es "Probablemente sea por un mantenimiento de rutina, intenta ingresar en 30 minutos".
   * **Tengo problemas con la descarga de datasets**: Al acceder a esta opción se le proporciona una respuesta predeterminada que es "El dataset puede estar deshabilitado temporalmente, intenta descargar otro similar".
 
-Para las opciones `Incidencia técnica`, `Solicitud de cambio` e `Issue interna`, se generará una issue automáticamente en ambos tableros al enviar el formulario. Esta, en caso de ser una solicitud de cambio o una incidencia que provenga de alguien externo al equipo de mantenimiento del proyecto, se valorará su realización o no. Luego, se priorizará mediante etiquetas y se asignará a un miembro del equipo lo antes posible para su implementación.
+Para las opciones `Incidencia técnica`, `Solicitud de cambio` e `Issue interna`, se generará una issue automáticamente en ambos tableros al enviar el formulario. Esta, en caso de ser una solicitud de cambio o una incidencia que provenga de alguien externo al equipo de mantenimiento del proyecto, se valorará su realización o no, pudiendo negar su implementación (pasándola a la columna `REJECTED` de los tableros). Luego, se priorizará mediante etiquetas y se asignará a un miembro del equipo lo antes posible para su implementación.
 
 [Índice](#índice) / [Políticas del equipo](#42-políticas-del-equipo)
 
 ### 4.2.2 Política de ramas
-El repositorio sigue la estructura de reamas EGC Flow para el desarrollo del proyecto.
+El repositorio sigue la estructura de ramas EGC Flow para el desarrollo del proyecto.
 
 #### Ramas principales
 En el proyecto existen dos ramas principales:
@@ -145,7 +144,7 @@ En el proyecto existen dos ramas principales:
 * **`trunk`**: Representa la rama para la integración continua del proyecto. A partir de ella se despliega la versión de preproducción de la aplicación para realizar las comprobaciones previas al merge en main.
 
 #### Ramas de funcionalidad
-Las ramas de funcionalidad se crean para realizar tareas específcas. Estas siguen la siguiente nomenclatura: 
+Las ramas de funcionalidad se crean para realizar tareas específicas. Estas siguen la siguiente nomenclatura: 
   * **`feature_<tarea a implementar>`**: se pueden utilizar tantas `_` como sean necesarias, siempre y cuando no se generen nombres ilegibles, con esto se pretende dar a entender qué se está realizando en la rama correspondiente.
 
 Es importante que las ramas empiecen por `feature_` para la ejecución de determinados workflows.
@@ -193,6 +192,24 @@ Además, aunque el equipo ha utilizado la instalación manual para el desarrollo
 [Índice](#índice)
 
 ## 4.4 Cambios realizados
+
+* **WI 101 Comentarios en datasets**: Esta funcionalidad permite a los usuarios comentar en los datasets subidos a la aplicación. Además, el dueño del dataset podrá hacer de moderador de los comentarios de sus propios datasets, eliminando los comentarios que deseen. Como aspecto añadido a esta funcionalidad, se permite contestar a los comentarios ya publicados. De esta manera, se permite a los usuarios realizar preguntas, obtener información sobre el dataset o sugerir mejoras para el mismo.
+
+* **WI 69 Ver perfil de usuario**: Esta funcionalidad permite entrar en el perfil de usuario de los usuarios registrados, pudiendo de esta manera ver sus datos de perfil, donde se incluyen el nombre, apellido, afiliación, email, y el listado de datasets subidos. Además, está disponible la paginación de los datasets subidos, haciendo más sencillo explorar todos los datasets que ha subido el usuario en caso de ser grandes cantidades. Al entrar en un dataset, el usuario puede entrar en el perfil de la persona que ha subido el dataset.
+
+* **WI 83 Buscador avanzado de datasets**: Esta funcionalidad nos permite buscar datasets aplicando distintos filtros combinables entre sí. Algunos de los filtros que se han implementado han sido: por nombre, por autor, por etiquetas, por fechas, etc. Esto permite al usuario hacer una búsqueda rápida entre la una gran cantidad de datasets, pues nos permite combinar detalles específicos que, si tienes conocimientos de ellos, te permiten acelerar la búsqueda, ahorrando una gran cantidad de tiempo.
+
+* **WI 100 Ranking de datasets**: Esta funcionalidad permite a cualquier usuario de la aplicación ver el ranking de los datasets más vistos o descargados de la aplicación, descubriendo de esta manera cuáles son los datasets más populares de la aplicación. Esta sección es accesible desde la barra lateral de la aplicación. En ella se puede ver el ranking de los datasets que están enlazados para que al pulsar en ellos se pueda ver toda su información.
+
+* **WI 89 Doble factor de autenticación (2FA)**: Esta funcionalidad permite a los usuarios activar en sus cuentas el doble factor de autenticación, de forma que al iniciar sesión tras activarlo, además de la contraseña, se le pedirá un código número de 6 dígitos que le permitirá iniciar sesión. Esto es configurable desde el perfil del usuario, siendo necesario instalar alguna aplicación de gestión de este tipo de sistemas como Google Authenticator o Microsoft Authenticator. Esto aumenta la seguridad de las cuentas que lo tienen activado.
+
+* **WI 98 Recomendación automática de datasets**: Esta funcionalidad ofrece sugerencias a los usuarios sobre datasets relacionados con el dataset que está visualizando en el momento, de forma que puede descubrir nuevos datasets que le puedan parecer interesantes. Esto está implementado de forma que, al entrar en un dataset, vemos en la parte inferior los datasets más parecidos, marcando el porcentaje de similitud, al dataset que se está visualizando, pudiendo ver esta característica de forma general, por autor, por etiquetas (tags) y por afiliación.
+
+* **Fakenodo**: Esta funcionalidad proporciona una alternativa al servicio de Zenodo en forma de API integrada dentro de la propia aplicación. Esta implementada de forma que permite sincronizar los datasets que se suben a la aplicación, asignándoles un DOI y un record (este último en memoria, se pierde al entrar la aplicación en suspensión). Esta solo puede ser utilizada por usuarios con sesión iniciada, y tiene su propia interfaz dentro de la aplicación. Dentro del record que se crea, se puede acceder a la vista del dataset, descargar el dataset y ver el formato JSON del record, entre otras opciones.
+
+* **New datatype**: Esta funcionalidad adapta la aplicación a un tipo de datos en específico, a un formato, que en nuestro caso es CSVs de cerveza. Esta comprueba las columnas que contiene el CSV filtrando el tipo de valor que se introduce en algunas de ellas para confirmar el tipo. Para poder subir el dataset, se tendrá que cumplir el formato de columnas implementados implementado, y la extensión deberá ser exclusivamente `.csv`. Para la subida de los datasets se tendrá que proporcionar, además, el título que se le desea dar, una descripción con un mínimo de 4 caracteres, el tipo de publicación, las etiquetas (separadas por comas si son varias), y se podrán añadir más autores a parte del que sube el dataset.
+
+[Índice](#índice)
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
