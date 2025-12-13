@@ -5,7 +5,7 @@
 
 
 <p align="center">
-  <b>Cerveza Hub</b> 🍺 — Plataforma para gestión y publicación de datasets
+  <b>Cerveza Hub</b> 🍺 - Plataforma para gestión y publicación de datasets
 </p>
 
 <p align="center">
