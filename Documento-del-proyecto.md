@@ -23,15 +23,54 @@ Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar
 ## Resumen ejecutivo (800 palabras aproximadamente)
 Para el desarrollo del proyecto cerveza-hub-1, se ha empleado una metodología ágil para favorecer la colaboración de los miembros y la integración continua de nuevas funcionalidades. Este enfoque nos permite cumplir con los plazos definidos sin comprometer la calidad del proyecto, asegurando que el producto final responda a las expectativas del usuario. El trabajo se estructura en ciclos iterativos con hitos clave (M0, M1, M2 y M3), enfocándonos en cada uno de ellos en objetivos funcionales concretos. Las tareas se dividen en Work Items o WI asignadas al equipo. En nuestro caso, se gestionan visualmente mediante Jira y GitHub Project en columnas TODO, IN PROGRESS y DONE. Este sistema favorece la priorización, pues tenemos un sistema de etiquetas para ello, y promueve la comunicación sobre los avances en el proyecto.
 
+La metodología ágil se implementa mediante iteraciones de diferentes duraciones, entre M1 y M2 tres semanas, y entre M2 y M3 un mes y medio. En este tiempo se ha realizado el desarrollo de todos los componentes del proyecto, utilizando como principales vías de comunicación entre el equipo Discord y WhatsApp. Además, se ha realizado una revisión continua de los tableros Kanban del equipo para llevar una organización clara y estructurada, repartiendo tareas por hacer entre los integrantes del equipo para evitar la acumulación de tareas.
+
+La estrategia de comunicación se ha estructurado en tres niveles:
+  1. Comunicación rápida vía WhatsApp.
+  2. Reuniones para detalles técnicos vía Discord o en persona.
+  3. Documentación formal en la wiki del repositorio para decisiones arquitectónicas permanentes.
+Esta estrategia nos ha permitido mantener una comunicación fluida, sin pérdidas de información entre miembros del equipo.
+
 Para mantener un flujo de trabajo ordenado, se siguen políticas claras como la asignación de cada tarea a un responsable específico, etiquetándola según su complejidad, prioridad e impacto. Se usa una estructura de ramas de código basada en EGC Flow, con una rama `main` que representa la rama principal del proyecto, una rama `trunk` que representa la versión de preproducción del proyecto, y ramas `feature_*` donde se desarrollan las distintas tareas del proyecto. En cuanto a los commmits, estos siguen una política de conventional commits donde, por lo general, `feat` se utiliza para nuevas funcionalidades, `fix` para correcciones o `refactor` para refactorizar el código. Esta política se encuentra más detallada en su correspondiente apartado. 
 
-En cuanto a las herramientas utilizadas para el desarrollo, se hace uso de **GitHub Actions** para la integración y despliegue continuos, **Codacy** para analizar estáticamente el código, garantizando estándares de calidad, **Render** para el despliegue de la aplicación en producción y preproducción a través de la imagen de **Docker**, entre otras herramientas.
+En cuanto a las herramientas utilizadas para el desarrollo se hace uso de:
 
-EL desarrollo se realiza en **Visual Studio Code**, con extensiones para Python, análisis de código con **Flake8** y gestión de contenedores **Docker**. El sistema operativo base es **Ubuntu 22.04 o superior** para la compatibilidad con el proyecto. Como base de datos utilizamos **MariaDB** por su fácil integración con **Flask**, el framework que estructura la aplicación. Otras herramientas claves son **Selenium** (para pruebas de interfaz), **Docker** y **Vagrant** para entornos consistentes.
+* **GitHub Actions**: para la configuración de pipelines CI/CD que se ejecutan automáticamente en cada push según las condiciones establecidas, incluyendo los siguientes workflows:
 
-La calidad de las implementaciones se verifica mediante pruebas unitarias, de integración, de interfaz (con Selenium) o de carga con Locust. Los unitarios y de interfaz se ejectuan en cada integración en las ramas `feature_*`y `trunk`, asegurando que la integración sea fiable.
+  **Workflows de validación:**
+  - `CI_lint.yml`: Verificación con linters
+  - `CI_pytest.yml`: Ejecución de tests unitarios y de integración
+  
+  **Workflows de construcción:**
+  - `CD_dockerhub.yml`: Construcción de la imagen de Docker
+  
+  **Workflows de despliegue:**
+  - `CD_render.yml`: Despliegue automático en producción (Render)
+  - `CD_preproduction.yml`: Despliegue en preproducción (Render)
+  
+  **Workflows de calidad:**
+  - `CI_codacy.yml`: Análisis del código con Codacy para métricas de calidad
+  
+  **Workflows administrativos:**
+  - `CD_release.yml`: Creación automática de releases y tags versionados
+  - `CI_ansible.yml`: Configuración y provisionamiento de entornos Vagrant
 
-Por último, para la configuración del entorno de desarrollo se debe clonar el repositorio oficial desde GitHub y seguir las instrucciones detalladas en la documentación de instalación, configurando las dependencias y servicios requeridos.
+* **Codacy**: para analizar estáticamente el código, garantizando estándares de calidad.
+* **Render**: para el despliegue de la aplicación en producción y preproducción a través de la imagen de **Docker**.
+* **Docker**: que encapsula la aplicación en contenedroes, garantizando la consistencia de la aplicación.
+
+El desarrollo se realiza en **Visual Studio Code**, con extensiones para Python, análisis de código con **Flake8** y gestión de contenedores **Docker**. El sistema operativo base es **Ubuntu 22.04 o superior** para la compatibilidad con el proyecto. Como base de datos utilizamos **MariaDB** por su fácil integración con **Flask**, el framework que estructura la aplicación. Otras herramientas claves son **Selenium** (para pruebas de interfaz), **Docker** y **Vagrant** para entornos consistentes. El frontend utiliza Jinja2 para templates, complementado con JavaScript para interacciones dinámica.
+
+La calidad de las implementaciones se verifica mediante pruebas unitarias, de integración, de interfaz (con Selenium) o de carga con Locust. Los unitarios y de interfaz se ejecutan en cada integración en las ramas `feature_*`y `trunk`, asegurando que la integración sea fiable. Actualmente, mantenemos una cobertura del 83% según Codacy
+
+Entre los principales desafíos técnicos superados destacan:
+  1. La integración de new datatype tras la separación de los equipos.
+  2. El uso de la imagen de Docker para la realización del despliegue.
+  3. La configuración de la base de datos desplegada.
+  4. La implementación de la recomendación de datasets sin la WIs new datatype, necesitando adaptación posterior.
+Para la resolución de estas y otras incidencias técnicas, se han mantenido comunicaciones con la tutora del proyecto, realizando también consultas al resto del profesorado de la asignatura.
+
+Por último, para la configuración del entorno de desarrollo se debe clonar el repositorio oficial desde GitHub y seguir las instrucciones detalladas en la documentación de instalación, configurando las dependencias y servicios requeridos. El proyecto ha demostrado la efectividad de combinar metodologías ágiles con distintas tecnologías útiles para el desarrollo del proyecto.
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
