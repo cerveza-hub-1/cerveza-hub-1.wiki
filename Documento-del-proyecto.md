@@ -1,15 +1,27 @@
 # Índice
 
-Incluir un índice de los apartados cuando estén todos
+1. [Indicadores del proyecto](#1-indicadores-del-proyecto)
+2. [Integración con otros equipos](#2-integración-con-otros-equipos)
+3. [Resumen ejecutivo](#3-resumen-ejecutivo)
+4. [Descripción del sistema](#4-descripción-del-sistema)
+   - 4.1 [Metodología](#41-metodología)
+   - 4.2 [Políticas del equipo](#42-políticas-del-equipo)
+      - 4.2.1 [Política de Issues](#421-política-de-issues)
+      - 4.2.2 [Política de ramas](#422-política-de-ramas)
+      - 4.2.3 [Política de commits](#423-política-de-commits)
+   - 4.3 [Relación con los subsistemas](#43-relación-con-los-subsistemas)
+   - 4.4 [Cambios realizados](#44-cambios-realizados)
+
+---
 
 # 1. Indicadores del proyecto
 
-Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item| Dificultad
+Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item | Dificultad
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
 [Aguilar Morcillo, Marta](https://github.com/MartaAguilarMorcillo)| HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Amo Sánchez, Ángel](https://github.com/AngelAmoSanchez) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Chávez Malavé, Luis Emmanuel](https://github.com/luisemmanuelchavezm) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
-[Fernández Chica, Cristina](https://github.com/Cristinafernandezchica) | HH | XX | YY | 60 | II | Ver perfil de usuario (WIs 69) y Fakenodo | Low y Mandatory, repectivamente |
+[Fernández Chica, Cristina](https://github.com/Cristinafernandezchica) | 50 | 30 | 2944 | 60 | 8 | Ver perfil de usuario (WIs 69) y Fakenodo | Low y Mandatory, repectivamente |
 [Gutiérrez González, Candela Jazmín](https://github.com/candeegtz) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Miranda Balastegui, Iván](https://github.com/Ivanmbus) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve | H/M/L |
