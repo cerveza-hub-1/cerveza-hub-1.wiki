@@ -27,10 +27,11 @@ Para mantener un flujo de trabajo ordenado, se siguen políticas claras como la 
 
 En cuanto a las herramientas utilizadas para el desarrollo, se hace uso de **GitHub Actions** para la integración y despliegue continuos, **Codacy** para analizar estáticamente el código, garantizando estándares de calidad, **Render** para el despliegue de la aplicación en producción y preproducción a través de la imagen de **Docker**, entre otras herramientas.
 
-EL desarrollo se realiza en Visual Studio Code, con extensiones para Python, análisis de código con Flake8 y gestión de contenedores Docker.
+EL desarrollo se realiza en **Visual Studio Code**, con extensiones para Python, análisis de código con **Flake8** y gestión de contenedores **Docker**. El sistema operativo base es **Ubuntu 22.04 o superior** para la compatibilidad con el proyecto. Como base de datos utilizamos **MariaDB** por su fácil integración con **Flask**, el framework que estructura la aplicación. Otras herramientas claves son **Selenium** (para pruebas de interfaz), **Docker** y **Vagrant** para entornos consistentes.
 
+La calidad de las implementaciones se verifica mediante pruebas unitarias, de integración, de interfaz (con Selenium) o de carga con Locust. Los unitarios y de interfaz se ejectuan en cada integración en las ramas `feature_*`y `trunk`, asegurando que la integración sea fiable.
 
-NO CAMBIÉIS ESTO QUE LO TENGO EN PROCESO POR FAVOR
+Por último, para la configuración del entorno de desarrollo se debe clonar el repositorio oficial desde GitHub y seguir las instrucciones detalladas en la documentación de instalación, configurando las dependencias y servicios requeridos.
 
 ## Descripción del sistema (1.500 palabras aproximadamente)
 Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
