@@ -5,7 +5,7 @@
 Fakenodo | 29 | Unitarios / Selenium | 
 Zenodo | 29 | Unitarios / Selenium | 
 Ver perfil (WIs 69) | 2 | Unitarios / Selenium | 
-**TOTAL** | 60  | Uniatarios / Selenium | 
+**TOTAL** | 60  | Módulos fakenodo, zenodo, profile| 
 
 
 ## Ángel Amo Sánchez
