@@ -1,6 +1,6 @@
 # Bienvenido/a a la Wiki de cerveza-hub-1
 
-- Asignatura: Evolución y Gestión de la COnfiguración
+- Asignatura: Evolución y Gestión de la Configuración
 - Grupo: 2
 - Año académico: 2025/26
 
