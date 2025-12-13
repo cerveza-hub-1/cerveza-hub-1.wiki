@@ -31,7 +31,7 @@ FAKENODO_URL="http://localhost:5000/fakenodo/api/records"
 ## 2\. Creación y Aprovisionamiento de la VM
 ### 2.1. Levantar y Aprovisionar la VM
 
-Desde el directorio que contiene el `Vagrantfile`, ejecuta el siguiente comando:
+Desde el directorio que contiene el `Vagrantfile` (`cd vagrant/`), ejecuta el siguiente comando:
 
 ```bash
 vagrant up
