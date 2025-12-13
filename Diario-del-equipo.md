@@ -52,3 +52,10 @@ Asignatura: Evolución y gestión de la configuración
 - Asistentes: Iván Miranda Balastegui, Cristina Fernández Chica, Ángel Amo Sánchez, Luis Emmanuel Chávez Malavé y Candela Jazmín Gutiérrez González.
 - Acuerdos tomados:
   - Acuerdo 2025-12-04: Separación de los equipos en proyectos individuales por el bien de ambos equipos, pues el equipo considera que es demasiado arriesgado continuar la unión con el tiempo disponible hasta la entrega.
+
+
+---
+### ACTA 2025-05
+- Asistentes: Iván Miranda Balastegui, Cristina Fernández Chica, Ángel Amo Sánchez, Luis Emmanuel Chávez Malavé y Candela Jazmín Gutiérrez González.
+- Acuerdos tomados:
+  - Acuerdo 2025-12-12: El equipo realiza la grabación del vídeo demostración, y comenta el posible cambio a realizar en el proyecto para la defensa del 16 de diciembre. Además, se comenta la inclusión de nuevas opciones incluídas para el despliegue de la aplicación y su funcionamiento.
