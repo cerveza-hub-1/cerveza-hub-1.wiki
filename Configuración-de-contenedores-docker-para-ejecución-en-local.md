@@ -17,7 +17,7 @@ MARIADB_USER=uvlhubdb_user
 MARIADB_PASSWORD=uvlhubdb_password
 MARIADB_ROOT_PASSWORD=uvlhubdb_root_password
 
-WORKING_DIR=""
+WORKING_DIR=/app/
 FERNET_KEY= la_fernet_key
 FAKENODO_URL="http://localhost:5000/fakenodo/api/records"
 ```
