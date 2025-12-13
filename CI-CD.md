@@ -3,7 +3,7 @@
 ## Introducción general
 
 Este proyecto cuenta con un sistema de **Integración Continua (CI)** basado en **GitHub Actions**, cuyo objetivo es garantizar la calidad, estabilidad y seguridad del código en todas las fases del desarrollo.  
-Los distintos workflows se ejecutan automáticamente ante eventos como *push* a ramas de desarrollo (`feature_*`), integración (`trunk`) y ramas principales (`main`), permitiendo detectar errores de forma temprana y asegurar que el código cumple los estándares definidos antes de ser integrado.
+Los distintos workflows se ejecutan automáticamente al hacer *push* a ramas de desarrollo (`feature_*`), a la rama `trunk` o a la rama `main`, permitiendo detectar errores de forma temprana y asegurar que el código cumple los estándares definidos antes de ser integrado.
 
 El pipeline de CI cubre los siguientes aspectos clave:
 
