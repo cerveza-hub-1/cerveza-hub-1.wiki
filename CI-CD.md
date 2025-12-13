@@ -1,4 +1,4 @@
-# CI/CD del Proyecto
+# CI del Proyecto
 
 ## Introducción general
 
