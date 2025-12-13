@@ -3,9 +3,9 @@
 |Funcionalidad | Número de Tests | Tipos de Test | 
 ------------- | ------------- | ------------- |
 Fakenodo | 29 | Unitarios / Selenium | 
-Zenodo | 29 | Unitarios | 
-Ver perfil | HH | XX | 
-**TOTAL** | tHH  | - | 
+Zenodo | 29 | Unitarios / Selenium | 
+Ver perfil (WIs 69) | 2 | Unitarios / Selenium | 
+**TOTAL** | 60  | Uniatarios / Selenium | 
 
 
 ## Ángel Amo Sánchez
