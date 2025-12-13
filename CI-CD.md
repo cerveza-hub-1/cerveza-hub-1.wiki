@@ -8,7 +8,7 @@ Los distintos workflows se ejecutan automáticamente al hacer *push* a ramas de 
 El pipeline de CI cubre los siguientes aspectos clave:
 
 - Ejecución de **tests automáticos** con Pytest.
-- **Análisis de calidad de código** y estilo (linting y formateo).
+- **Análisis de calidad de código** y estilo con Lint.
 - **Análisis de cobertura y calidad** con Codacy.
 - **Validación de playbooks de Ansible** mediante comprobaciones de sintaxis y linting.
 
