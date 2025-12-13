@@ -58,7 +58,14 @@ vagrant provision
 
 Se ha añadido este apatado ya que en sistemas **Linux** (especialmente donde Docker o KVM se usan para virtualización), podría encontrar el siguiente error al intentar iniciar la máquina virtual:
 
-> There was an error while executing VBoxManage... VBoxManage: error: VirtualBox can't operate in VMX root mode. Please disable the KVM kernel extension... (VERR\_VMX\_IN\_VMX\_ROOT\_MODE)
+> There was an error while executing `VBoxManage`, a CLI used by Vagrant
+for controlling VirtualBox. The command and stderr is shown below.
+
+Command: ["startvm", "7c2e75f3-d96c-41a8-b2f8-e30f9da3955f", "--type", "headless"]
+
+Stderr: VBoxManage: error: VirtualBox can't operate in VMX root mode. Please disable the KVM kernel extension, recompile your kernel and reboot (VERR_VMX_IN_VMX_ROOT_MODE)
+VBoxManage: error: Details: code NS_ERROR_FAILURE (0x80004005), component ConsoleWrap, interface IConsole
+
 
 Este error ocurre porque **KVM** (el módulo de virtualización nativo de Linux) está usando recursos de hardware que **VirtualBox** necesita para funcionar, para liberar estos recursos en el Host sin reiniciar el sistema ejecuta los siguientes comandos. 
 
