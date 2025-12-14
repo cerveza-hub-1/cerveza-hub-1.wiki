@@ -26,3 +26,13 @@ Comment | 11 | Unitarios y de Integración |
 Comment | 3 | Selenium | 
 Comment | 7 | Locust | 
 **TOTAL** | 21  | Módulo comment |  
+
+
+## Candela Jazmín Gutiérrez González
+
+|Funcionalidad | Número de Tests | Tipos de Test | 
+------------- | ------------- | ------------- |
+Datasets recomendados | 10 | Unitarios | 
+Datasets recomendados | 1 | Selenium | 
+Datasets recomendados | 1 | Locust | 
+**TOTAL** | 12  | Módulo Dataset |  
