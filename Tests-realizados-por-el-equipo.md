@@ -36,3 +36,12 @@ Datasets recomendados | 10 | Unitarios |
 Datasets recomendados | 1 | Selenium | 
 Datasets recomendados | 1 | Locust | 
 **TOTAL** | 12  | Módulo Dataset |  
+
+## Iván Miranda Balastegui
+
+|Funcionalidad | Número de Tests | Tipos de Test | 
+------------- | ------------- | ------------- |
+Ranking | 5 | Unitarios | 
+Ranking recomendados | 1 | Selenium | 
+Ranking recomendados | 3 | Integración| 
+**TOTAL** | 9  | Módulo Dataset |  
