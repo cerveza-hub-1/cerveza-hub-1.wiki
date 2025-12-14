@@ -487,7 +487,7 @@ pip install -r requirements.txt
 ```
 ### Script de post-instalación para descargar recursos de PLN y tests
 
-El primer script es necesario para la ejecución de la aplicación ya que descarga los corpus necesarios de NTLK usados en la aplicación.
+El primer script es necesario para la ejecución de la aplicación ya que descarga los corpus necesarios de NTLK usados en la aplicación.  
 El segundo script es necesario para el correcto funcionamiento de los tests de Profile, si se quisieran ejecutar en local. 
 
 ```bash
