@@ -15,4 +15,14 @@ Ver perfil (WIs 69) | 2 | Unitarios / Selenium |
 2FA | 45 | Unitarios | 
 2FA | 14 | Selenium | 
 2FA | 14 | Locust | 
-**TOTAL** | 73  | Módulos Auth y Profile | 
+**TOTAL** | 73  | Módulos Auth y Profile |
+
+
+## Marta Aguilar Morcillo
+
+|Funcionalidad | Número de Tests | Tipos de Test | 
+------------- | ------------- | ------------- |
+Comment | 11 | Unitarios y de Integración | 
+Comment | 3 | Selenium | 
+Comment | 7 | Locust | 
+**TOTAL** | 21  | Módulo comment |  
