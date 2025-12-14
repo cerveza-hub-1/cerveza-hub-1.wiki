@@ -11,6 +11,7 @@
       - 4.2.3 [Política de commits](#423-política-de-commits)
    - 4.3 [Relación con los subsistemas](#43-relación-con-los-subsistemas)
    - 4.4 [Cambios realizados](#44-cambios-realizados)
+5. [Visión global del proceso de desarrollo](#4-visión-global-del-proceso-de-desarrollo)
 
 ---
 
@@ -230,11 +231,11 @@ Además, aunque el equipo ha utilizado la instalación manual para el desarrollo
 
 [Índice](#índice)
 
-## Visión global del proceso de desarrollo
+# 5. Visión global del proceso de desarrollo
 
 La gestión del cambio en el proyecto **cerveza-hub-1** se trata de un procedimiento estructurado que asegura que cualquier modificación de la línea base del software —ya sea la incorporación de un *work item* o la corrección de una incidencia— se evalúe, se clasifique con una prioridad, se implemente y se despliegue de manera controlada. El objetivo es garantizar que cada cambio que aporte valor al sistema no afecte a la estabilidad ni a la calidad del producto final.
 
-### 1. Solicitud del cambio
+## 5.1 Solicitud del cambio
 Una solicitud de cambio es el punto de partida del proceso. Para poder crear una petición se debe acceder al formulario disponible, el cual permite solicitar distintos tipos de *issues*:
 
 - **Incidencia técnica**: cuando al usar el sistema cerveza-hub-1 se experimenta algún tipo de anomalía o error.  
@@ -265,11 +266,11 @@ Una vez completada, la solicitud se crea automáticamente en los tableros Kanban
 
 ---
 
-### 2. Flujo de trabajo
+## 5.2 Flujo de trabajo
 El flujo de trabajo establece los pasos que sigue cada solicitud de cambio:
 
 1. **Recepción de la petición**: el cambio se registra formalmente en los tableros.  
-2. **Toma de decisión por los CRs (Change Request Board)**:  
+2. **Toma de decisión**:  
    - **Aprobado**: se prepara y programa un paquete de trabajo, indicando su grado de prioridad y añadiendo las etiquetas correspondientes.  
    - **Rechazado**: se documenta la razón y se cierra la issue.  
 3. **Análisis de impacto**: se evalúa la prioridad y se añaden las etiquetas correspondientes que reflejan la actividad: *WIs fácil, difícil, media, docs, test, incidencia…*.  
@@ -281,7 +282,7 @@ Este flujo asegura que cada modificación esté controlada y trazada desde su or
 
 ---
 
-### 3. Implementación del cambio
+## 5.3 Implementación del cambio
 La implementación de un cambio sigue un proceso técnico definido:
 
 1. **Creación de rama**: se genera una rama a partir de `trunk` siguiendo la nomenclatura `feature_nombre-del-cambio`.  
@@ -303,7 +304,7 @@ Este proceso asegura que cada cambio esté probado, validado y documentado antes
 
 ---
 
-### 4. Ejemplo aplicado
+## 5.4 Ejemplo aplicado
 El cambio propuesto consiste en **modificar la lógica del sistema que actualmente muestra los datasets más descargados, para que muestre en primer lugar los menos descargados**. Este ejemplo permite ilustrar cómo se aplica el procedimiento de gestión del cambio de principio a fin.
 
 #### 1. Solicitud del cambio
@@ -316,7 +317,7 @@ La solicitud se crea en el formulario y se registra automáticamente en los tabl
 
 #### 2. Flujo de trabajo
 1. **Recepción de la petición**: la issue queda registrada en los tableros.  
-2. **Decisión del CR Board**: el cambio se aprueba.  
+2. **Decisión**: el cambio se aprueba.  
 3. **Análisis de impacto**: se evalúa que el cambio afecta al módulo de datasets y se le asigna la prioridad *Medium* y se añade la etiqueta *solicitud de cambio*.  
 4. **Asignación de la tarea**: se asigna a un desarrollador del equipo.  
 5. **Implementación del cambio**: se inicia el desarrollo en una rama específica.  
@@ -341,10 +342,10 @@ La solicitud se crea en el formulario y se registra automáticamente en los tabl
 6. **Despliegue en producción**: merge en `main` y despliegue automático en Render.  
 7. **Creación de issue para pruebas adicionales**: se genera una issue con etiqueta *test* para ampliar la cobertura de pruebas, asegurando que futuros cambios no alteren la lógica del ranking.  
 
----
-
 ### 5. Resultado
 El sistema ahora muestra en primer lugar los datasets menos descargados, cumpliendo con la solicitud de cambio. La funcionalidad queda documentada en la wiki y cubierta por nuevas pruebas, garantizando su estabilidad
+
+---
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
