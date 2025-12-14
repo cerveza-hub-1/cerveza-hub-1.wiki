@@ -128,9 +128,15 @@
 
 ---
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/cerveza-hub-1/cerveza-hub-1/main/app/static/img/logos/logo-light.png" alt="Cerveza Hub Logo" width="200"/>
+</p>
+
+
 <div align="center">
 
- 🍺 **Cerveza Hub 1**
+  <img src="https://raw.githubusercontent.com/cerveza-hub-1/cerveza-hub-1/main/app/static/img/logos/logo-light.png" alt="Cerveza Hub Logo" width="200"/>
+
 
 [![Aplicación desplegada](https://img.shields.io/badge/Alhambra1925-blue)](https://cerveza-hub-latest.onrender.com/)
 [![Preproducción](https://img.shields.io/badge/preproducción-primary)](https://cerveza-hub-1.onrender.com/)
