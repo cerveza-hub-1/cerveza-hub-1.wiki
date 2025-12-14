@@ -1,35 +1,7 @@
 # Resumen de Configuración y Despliegue Local con Vagrant
 
-## 1\. Preparación del Entorno Local
-
-Para el despliegue local con Vagrant, la configuración de la máquina virtual (VM) se define a través de dos archivos principales: el `.env` (para variables de entorno) y el `Vagrantfile` (para la configuración de la VM y el aprovisionamiento con Ansible).
-
-### 1.1. Configuración del archivo `.env`
-
-En primer lugar hay que asegurar que el archivo `.env` para cargar las variables esté correctamente configurado con los parámetros de la aplicación. Estos parámetros serán inyectados a la VM por Ansible.
-
-```env
-FLASK_APP_NAME="UVLHUB.IO(dev)"
-FLASK_ENV=development
-DOMAIN=localhost:5000
-
-MARIADB_HOSTNAME=localhost
-MARIADB_PORT=3306
-MARIADB_DATABASE=tu_base_de_datos
-MARIADB_TEST_DATABASE=tu_base_de_datos_test
-MARIADB_USER=uvlhubdb_user
-MARIADB_PASSWORD=uvlhubdb_password
-MARIADB_ROOT_PASSWORD=uvlhubdb_root_password
-
-WORKING_DIR= la_ruta_de_trabajo  # Usualmente se establece en "/vagrant/" en el Vagrantfile
-FERNET_KEY= la_fernet_key
-FAKENODO_URL="http://localhost:5000/fakenodo/api/records"
-```
-
------
-
-## 2\. Creación y Aprovisionamiento de la VM
-### 2.1. Levantar y Aprovisionar la VM
+## 1\. Creación y Aprovisionamiento de la VM
+### 1.1. Levantar y Aprovisionar la VM
 
 Desde el directorio que contiene el `Vagrantfile` (`cd vagrant/`), ejecuta el siguiente comando:
 
@@ -44,7 +16,7 @@ Este comando:
 3.  Sincroniza la carpeta local con `/vagrant` en la VM.
 4.  Ejecuta el playbook `00_main.yml` de Ansible para instalar todas las dependencias y la base de datos.
 
-### 2.2. Reaprovisionamiento
+### 1.2. Reaprovisionamiento
 
 Si la VM ya está encendida y solo necesita volver a ejecutar el aprovisionamiento (por ejemplo, después de cambiar un archivo de Ansible), usa:
 
@@ -54,7 +26,7 @@ vagrant provision
 
 -----
 
-## 3\. Solución de Errores Críticos del Host (VMX/KVM)
+## 2\. Solución de Errores Críticos del Host (VMX/KVM)
 
 Se ha añadido este apatado ya que en sistemas **Linux** (especialmente donde Docker o KVM se usan para virtualización), podría encontrar el siguiente error al intentar iniciar la máquina virtual:
 
