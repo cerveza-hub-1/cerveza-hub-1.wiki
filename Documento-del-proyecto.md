@@ -230,8 +230,121 @@ Además, aunque el equipo ha utilizado la instalación manual para el desarrollo
 
 [Índice](#índice)
 
-## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+## Visión global del proceso de desarrollo
+
+La gestión del cambio en el proyecto **cerveza-hub-1** se trata de un procedimiento estructurado que asegura que cualquier modificación de la línea base del software —ya sea la incorporación de un *work item* o la corrección de una incidencia— se evalúe, se clasifique con una prioridad, se implemente y se despliegue de manera controlada. El objetivo es garantizar que cada cambio que aporte valor al sistema no afecte a la estabilidad ni a la calidad del producto final.
+
+### 1. Solicitud del cambio
+Una solicitud de cambio es el punto de partida del proceso. Para poder crear una petición se debe acceder al formulario disponible, el cual permite solicitar distintos tipos de *issues*:
+
+- **Incidencia técnica**: cuando al usar el sistema cerveza-hub-1 se experimenta algún tipo de anomalía o error.  
+- **Solicitud de cambio**: cuando existe alguna desconformidad con la versión actual o se requiere una nueva funcionalidad.  
+- **Consulta general**: para obtener respuestas a preguntas comunes sobre el sistema.  
+- **Issue interna**: para la creación de *issues* internas del equipo de trabajo.  
+
+Cada tipo de solicitud debe completarse con la información correspondiente:
+
+- **Incidencia técnica**:  
+  - Resumen: frase breve que describa la anomalía.  
+  - ¿Cómo reproducir la incidencia?: pasos concretos para replicar el error.  
+  - ¿Qué esperabas obtener? ¿Qué obtuviste?: comparación entre resultado esperado y obtenido.  
+  - Versión del producto y sistema operativo utilizado.  
+  - Información adicional relevante.  
+
+- **Solicitud de cambio**:  
+  - Resumen: descripción breve del cambio solicitado.  
+  - Motivo del cambio: justificación de la necesidad.  
+  - Detalle del cambio: explicación técnica o funcional de lo que se desea implementar.  
+
+- **Issue interna**:  
+  - Resumen: frase breve que describa la issue.  
+  - Relación: elementos, componentes o documentos afectados.  
+  - Trabajo a realizar: descripción detallada de las tareas necesarias.  
+
+Una vez completada, la solicitud se crea automáticamente en los tableros Kanban de **GitHub Project** y **Jira**, quedando registrada para su gestión. Tras esta creación, se procede a aplicar el flujo de trabajo definido.
+
+---
+
+### 2. Flujo de trabajo
+El flujo de trabajo establece los pasos que sigue cada solicitud de cambio:
+
+1. **Recepción de la petición**: el cambio se registra formalmente en los tableros.  
+2. **Toma de decisión por los CRs (Change Request Board)**:  
+   - **Aprobado**: se prepara y programa un paquete de trabajo, indicando su grado de prioridad y añadiendo las etiquetas correspondientes.  
+   - **Rechazado**: se documenta la razón y se cierra la issue.  
+3. **Análisis de impacto**: se evalúa la prioridad y se añaden las etiquetas correspondientes que reflejan la actividad: *WIs fácil, difícil, media, docs, test, incidencia…*.  
+4. **Asignación de la tarea**: se asigna un responsable para su ejecución.  
+5. **Implementación del cambio**: el miembro del equipo responsable del cambio inicia la fase de desarrollo.  
+6. **Validación y despliegue**: el cambio pasa por pruebas y se despliega en entornos de preproducción y producción.  
+
+Este flujo asegura que cada modificación esté controlada y trazada desde su origen hasta su despliegue final.
+
+---
+
+### 3. Implementación del cambio
+La implementación de un cambio sigue un proceso técnico definido:
+
+1. **Creación de rama**: se genera una rama a partir de `trunk` siguiendo la nomenclatura `feature_nombre-del-cambio`.  
+2. **Desarrollo**: se implementa el cambio en la nueva rama, realizando commits con la convención *Conventional Commits* (ejemplo: `feat(dataset): añadir exportación CSV`).  
+3. **Ejecución de pruebas**: se lanzan los tests unitarios, de integración y de interfaz.  
+   - Si algún test falla, se analiza el impacto del error y se decide si adaptar la prueba a la nueva implementación o corregir la implementación.  
+4. **Comprobación del funcionamiento correcto**: se valida que la nueva funcionalidad cumple con lo solicitado.  
+5. **Push y CI/CD**: se sube la rama al repositorio y se ejecutan los pipelines de **GitHub Actions**.  
+   - Si el pipeline falla, se corrigen los errores hasta que la validación sea satisfactoria.  
+6. **Merge en trunk**: una vez validado, se integra la rama en `trunk` para pruebas en preproducción.  
+7. **Despliegue en producción**: tras superar las validaciones, se hace merge en `main` y Render despliega la nueva versión.  
+8. **Creación de issue para pruebas adicionales**: una vez desplegado el cambio, el encargado del cambio creará una issue destinada a la creación o ampliación de pruebas relacionadas con la nueva funcionalidad.  
+   - Esta issue se clasifica con la etiqueta *test* y se asigna al mismo miembro a cargo del cambio.  
+   - Su objetivo es garantizar que el cambio quede cubierto por pruebas unitarias, de integración y de interfaz, evitando que futuros desarrollos rompan la funcionalidad añadida.  
+   - En caso de que se detecten incidencias derivadas del cambio, se crean issues adicionales vinculadas a la principal, cerrando el ciclo de retroalimentación entre desarrollo y calidad.  
+   - El proceso de creación de pruebas seguirá el mismo flujo de trabajo de implementación del cambio.  
+
+Este proceso asegura que cada cambio esté probado, validado y documentado antes de llegar a los usuarios finales, y que las pruebas evolucionen junto con el sistema para mantener la calidad a largo plazo.
+
+---
+
+### 4. Ejemplo aplicado
+El cambio propuesto consiste en **modificar la lógica del sistema que actualmente muestra los datasets más descargados, para que muestre en primer lugar los menos descargados**. Este ejemplo permite ilustrar cómo se aplica el procedimiento de gestión del cambio de principio a fin.
+
+#### 1. Solicitud del cambio
+- **Tipo de issue**: Solicitud de cambio.  
+- **Resumen**: “Modificar el ranking de datasets para mostrar los menos descargados”.  
+- **Motivo del cambio**: Se busca dar visibilidad a datasets poco utilizados, fomentando su exploración por parte de los usuarios.  
+- **Detalle del cambio**: Ajustar la consulta en la base de datos para ordenar los resultados en orden ascendente por número de descargas.  
+
+La solicitud se crea en el formulario y se registra automáticamente en los tableros de **GitHub Project** y **Jira**.
+
+#### 2. Flujo de trabajo
+1. **Recepción de la petición**: la issue queda registrada en los tableros.  
+2. **Decisión del CR Board**: el cambio se aprueba.  
+3. **Análisis de impacto**: se evalúa que el cambio afecta al módulo de datasets y se le asigna la prioridad *Medium* y se añade la etiqueta *solicitud de cambio*.  
+4. **Asignación de la tarea**: se asigna a un desarrollador del equipo.  
+5. **Implementación del cambio**: se inicia el desarrollo en una rama específica.  
+6. **Validación y despliegue**: el cambio pasa por pruebas unitarias, de integración y de interfaz, y se despliega primero en preproducción y luego en producción.  
+
+#### 3. Implementación técnica
+1. **Creación de rama**: `feature_ranking_datasets_least_downloaded`.  
+2. **Desarrollo**:  
+   - Modificación de la consulta en el backend.  
+   - Actualización de la plantilla (frontend) para reflejar el nuevo orden en la interfaz.  
+   - Commit inicial:  
+     ```text
+     feat(ranking): cambiar lógica para mostrar datasets menos descargados
+     ```  
+3. **Ejecución de pruebas**:  
+   - Pruebas unitarias para verificar que la consulta devuelve resultados en orden ascendente.  
+   - Pruebas de integración para comprobar que el endpoint `/ranking` responde correctamente.  
+   - Pruebas de interfaz con Selenium para validar que la vista muestra los datasets menos descargados.  
+   - En caso de fallo, se corrige la implementación o se ajustan las pruebas.  
+4. **Push y CI/CD**: se sube la rama y se ejecutan los pipelines de GitHub Actions (`lint`, `pytest`, `Codacy`).  
+5. **Merge en trunk**: tras superar las validaciones, se integra en `trunk` y se despliega en Render (preproducción).  
+6. **Despliegue en producción**: merge en `main` y despliegue automático en Render.  
+7. **Creación de issue para pruebas adicionales**: se genera una issue con etiqueta *test* para ampliar la cobertura de pruebas, asegurando que futuros cambios no alteren la lógica del ranking.  
+
+---
+
+### 5. Resultado
+El sistema ahora muestra en primer lugar los datasets menos descargados, cumpliendo con la solicitud de cambio. La funcionalidad queda documentada en la wiki y cubierta por nuevas pruebas, garantizando su estabilidad
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
