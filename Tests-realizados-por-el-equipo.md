@@ -41,6 +41,6 @@ Datasets recomendados | 1 | Locust |
 
 |Funcionalidad | Número de Tests | Tipos de Test | 
 ------------- | ------------- | ------------- |
-Ranking | 8 | Unitarios y de Integración | 
-Ranking recomendados | 1 | Selenium | 
+Ranking dataset | 8 | Unitarios y de Integración | 
+Ranking dataset | 1 | Selenium | 
 **TOTAL** | 9  | Módulo Dataset |  
