@@ -24,3 +24,4 @@
 - [Jira del equipo](https://candeegtz.atlassian.net/jira/software/projects/CH/boards/1)
 - [GitHub Project del equipo](https://github.com/orgs/cerveza-hub-1/projects/1/views/1)
 - [Recubrimiento con Codacy](https://app.codacy.com/gh/cerveza-hub-1/cerveza-hub-1/dashboard)
+- [Vídeo demostración](https://uses0-my.sharepoint.com/:v:/g/personal/criferchi_alum_us_es/IQD4OOSJ8cOrRZFge0NU77F2AXHMBcveR7WIYTWKaN6uuAA?e=rLI0kW)
