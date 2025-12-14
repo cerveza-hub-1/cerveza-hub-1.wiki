@@ -85,7 +85,7 @@
 </details>
 
 <details>
-<summary>🔧 <a href="Configuración-del-hook-de-commits-Conventional-Commits">Hook de Commits</a></summary>
+<summary>🔧 <a href="Configuración-del-hook-de-commits-(Conventional-Commits)">Hook de Commits</a></summary>
 
 
 </details>
