@@ -23,7 +23,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item | Dificu
 [Chávez Malavé, Luis Emmanuel](https://github.com/luisemmanuelchavezm) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
 [Fernández Chica, Cristina](https://github.com/Cristinafernandezchica) | 50 | 30 | 2944 | 60 | 8 | Ver perfil de usuario (WIs 69) y Fakenodo | Low y Mandatory, repectivamente |
 [Gutiérrez González, Candela Jazmín](https://github.com/candeegtz) | 50 | 20 | YY | 12 | II | Descripción breve | H/M/L |
-[Miranda Balastegui, Iván](https://github.com/Ivanmbus) | HH | XX | YY | ZZ | II | Descripción breve | H/M/L |
+[Miranda Balastegui, Iván](https://github.com/Ivanmbus) | 50 | 61 | 1438 | 9 | 7 | Hacer un ranking de datasets por visualizaciones y descargas | Medium|
 **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve | H/M/L |
 
 # 2. Integración con otros equipos
