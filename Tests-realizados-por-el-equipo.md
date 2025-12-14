@@ -15,4 +15,4 @@ Ver perfil (WIs 69) | 2 | Unitarios / Selenium |
 2FA | 45 | Unitarios | 
 2FA | 14 | Selenium | 
 2FA | 14 | Locust | 
-**TOTAL** | 72  | Módulos Auth y Profile | 
+**TOTAL** | 73  | Módulos Auth y Profile | 
