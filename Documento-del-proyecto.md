@@ -89,12 +89,19 @@ Por último, para la configuración del entorno de desarrollo se debe clonar el 
 El proyecto está desarrollado siguiendo una metodología ágil que favorece la colaboración continua y la entrega progresiva de las distintas funcionalidades pedidas. Esto asegura la consecución de los objetivos establecidos para cada uno de los hitos del proyecto, manteniéndonos alineados con la calidad y las necesidades del usuario. El trabajo se ha organizado en iteraciones estructuradas en Milestones (M0, M1, M2 y M3). En cada uno de ellos se ha pretendido alcanzar las metas establecidas en la asignatura. Las funcionalidades están divididas, por tanto, en tareas manejables llamadas Work Items (WIs). Cada una de ellas se ha asignado a un miembro del equipo.
 
 Para el manejo y seguimiento de estas tareas se han utilizado dos herramientas Kanban, Jira y GitHub Project. Esta decisión de utilizar ambas herramientas está basada en facilitar la visualización de las tareas por parte del profesor o profesora a la hora de corregir el proyecto y de los compañeros en la realización de los seguimientos, pues aunque el equipo planteó en un principio utilizar únicamente Jira, consideramos que GitHub Project es de más fácil seguimiento para todos los interesados. Estos tableros están organizados en tres columnas `TODO`, `IN PROGRESS`, `DONE` Y `REJECTED`. Dentro de estos tableros se utilizan distintas etiquetas que nos permiten clasificar las issues según su tipo y asignarles una prioridad. Las etiquetas de las que ha hecho uso el equipo son:
+
+**Clasificación de WIs**
   * **WIs_fáciles**: Para indicar que la tarea pertenece a una WIs clasificada con dificultad fácil en la asignatura.
   * **WIs_medias**: Para indicar que la tarea pertenece a una WIs clasificada con dificultad media en la asignatura.
   * **WIs_difíciles**: Para indicar que la tarea pertenece a una WIs clasificada con dificultad difícil en la asignatura.
+  * **Mandatory**: Para indicar que la tarea pertenece a una WIs clasificada como obligatoria en la asignatura.
+
+**Prioridad** 
   * **low**: Para tareas de prioridad baja.
   * **medium**: Para tareas de prioridad media.
   * **high**: Para tareas de prioridad alta.
+
+**Clasificación por finalidad**
   * **test**: Para tareas de testing.
   * **CI/CD**: Para tareas de implementación de CI o CD.
   * **docs**: Para tareas de documentación.
@@ -110,11 +117,11 @@ Este sistema nos ha permitido realizar una clasificación y priorización de las
 ## 4.2 Políticas del equipo 
 
 ### 4.2.1 Política de Issues
-Para la gestión de las issues en el proyecto, se ha creado un formulario que genera las issus automáticamente en Jira y en GitHub Project a la vez. El formulario se encuentra disponible en el siguiente [enlace](https://docs.google.com/forms/d/e/1FAIpQLScwQkqQGxynOu-uB2ipcGayPQxH8K4aOa9jgo-Pb96t1WEEUg/viewform). Este formulario tiene distintos tipos de solicitudes, en función de la característica principal de las issue que se quiere crear, las categorías de solicitud son:
-    * **Incidencia técnica**: Para incidencias detectadas durante el uso del producto.
-    * **Solicitud de cambio**: Para peticiones de cambio en el proyecto. Esto está pensado para los clientes que usen el producto.
-    * **Consulta general**: Para consultar preguntas frecuentes al equipo en cuanto al sistema desplegado. Pensado para usuarios futuros.
-    * **Issue interna**: Para issues que el equipo quiera crear internamente que no sean necesariamente errores en la aplicación.
+Para la gestión de las issues en el proyecto, se ha creado un formulario que genera las issus automáticamente en Jira y en GitHub Project a la vez. El formulario se encuentra disponible en el siguiente [enlace](https://docs.google.com/forms/d/e/1FAIpQLScwQkqQGxynOu-uB2ipcGayPQxH8K4aOa9jgo-Pb96t1WEEUg/viewform). Este formulario tiene distintos tipos de solicitudes, en función de la característica principal de las issue que se quiere crear, las categorías de solicitud son:  
+* **Incidencia técnica**: Para incidencias detectadas durante el uso del producto.
+* **Solicitud de cambio**: Para peticiones de cambio en el proyecto. Esto está pensado para los clientes que usen el producto.
+* **Consulta general**: Para consultar preguntas frecuentes al equipo en cuanto al sistema desplegado. Pensado para usuarios futuros.
+* **Issue interna**: Para issues que el equipo quiera crear internamente que no sean necesariamente errores en la aplicación.
 
 A continuación, se va a explicar como funciona cada uno de estos apartados del formulario:
 
