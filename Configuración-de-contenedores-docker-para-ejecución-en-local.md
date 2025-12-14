@@ -7,22 +7,18 @@ Para realizar el despliegue en local, es necesario configurar el archivo `.env.d
 ```env
 FLASK_APP_NAME="UVLHUB.IO(dev)"
 FLASK_ENV=development
-DOMAIN=localhost:5000
-
-MARIADB_HOSTNAME=localhost
+DOMAIN=localhost
+MARIADB_HOSTNAME=db
 MARIADB_PORT=3306
-MARIADB_DATABASE=tu_base_de_datos
-MARIADB_TEST_DATABASE=tu_base_de_datos_test
+MARIADB_DATABASE=cerveza_hub
+MARIADB_TEST_DATABASE=cerveza_hub_test
 MARIADB_USER=uvlhubdb_user
 MARIADB_PASSWORD=uvlhubdb_password
-MARIADB_ROOT_PASSWORD=uvlhubdb_root_password
-
+MARIADB_ROOT_PASSWORD=root_password
 WORKING_DIR=/app/
-FERNET_KEY= la_fernet_key
+FERNET_KEY="lhvpygor43DhenxDWQkWfcWRUcuicXIBUQytyqDmZKY="
 FAKENODO_URL="http://localhost:5000/fakenodo/api/records"
 ```
-
-Asegúrate de reemplazar `tu_base_de_datos`,`tu_base_de_datos_test`, `uvlhubdb_user`, `uvlhubdb_password`, `uvlhubdb_root_password` por los nombres reales, el usuario y las contraseñas de tus base de datos local.
 
 ---
 
