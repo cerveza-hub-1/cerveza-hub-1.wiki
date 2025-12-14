@@ -232,29 +232,6 @@ Además, aunque el equipo ha utilizado la instalación manual para el desarrollo
 
 ## Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
-### Ejemplo de cambio: botón de “me gusta” en los metadatos de los datasets
-
-Para ilustrar el proceso completo de desarrollo, se describe a continuación un ejemplo de cambio: la propuesta de añadir un botón de “me gusta” en los metadatos de los datasets, con el objetivo de permitir observar las valoraciones de los datasets por parte de los usuarios.
-
-#### Propuesta y creación de la issue
-
-El cambio podría ser propuesto mediante una **solicitud de cambio** a través del formulario de issues. En el formulario se describiría el motivo del cambio, por ejemplo, mejorar la visibilidad y valoración de los datasets más relevantes, y se detallaría la funcionalidad deseada a un nivel conceptual. Al enviarse el formulario, se generaría automáticamente una issue en Jira y en GitHub Project, ubicada inicialmente en la columna TODO.
-
-#### Evaluación y priorización
-
-Una vez creada la issue, el equipo evaluaría su viabilidad, impacto y alineación con los objetivos del proyecto y del milestone en curso. Al tratarse de una mejora funcional, se clasificaría como **enhancement**, se le asignaría una prioridad adecuada y se determinaría su dificultad. Si el cambio se considera adecuado para el estado actual del proyecto, la issue se mantendría activa; en caso contrario, podría ser rechazada y movida a la columna REJECTED, dejando constancia de la decisión.
-
-#### Planificación e implementación
-
-Tras la priorización, la issue se asignaría a un miembro del equipo y se movería a la columna IN PROGRESS. Se crearía una rama de funcionalidad específica siguiendo la nomenclatura establecida. Durante esta fase, el desarrollo se realizaría de manera incremental, con commits claros y trazables que reflejen el avance del trabajo.
-
-A lo largo de la implementación, el equipo se apoyaría en las herramientas de integración continua para validar que el cambio no introduce regresiones ni problemas de calidad. Aunque los detalles técnicos no se abordan en este apartado, es importante destacar que el proceso está diseñado para detectar errores de forma temprana y asegurar que el sistema sigue siendo estable.
-
-#### Integración y despliegue
-
-Una vez completada la funcionalidad y superadas las validaciones necesarias, el cambio se integraría en la rama de integración continua (*trunk*). Desde este entorno de preproducción, se realizarían las comprobaciones finales antes de su promoción a producción. Finalmente, el cambio se integraría en la rama *main*, desencadenando el despliegue automático en producción a través de los workflows configurados.
-
-La issue asociada se movería a la columna DONE, cerrando el ciclo de vida del cambio y dejando un registro completo del proceso seguido, desde la propuesta inicial hasta su disponibilidad para los usuarios finales.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
