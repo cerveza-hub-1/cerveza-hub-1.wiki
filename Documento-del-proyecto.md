@@ -352,8 +352,195 @@ El sistema ahora muestra en primer lugar los datasets menos descargados, cumplie
 
 ---
 
-### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+# 6. Entorno de desarrollo 
+ 
+A continuación se detalla el entorno de desarrollo utilizado durante el proyecto y los entornos de desarrollo alternativos.
+
+## 6.1 Entorno de desarrollo usando flask
+
+Los pasos para la instalación del repositorio son los siguientes:
+
+
+### Actualizar el sistema
+
+```bash
+sudo apt update -y
+sudo apt upgrade -y
+````
+
+### Clonar el repositorio
+
+Clonar el repositorio usando ssh:
+
+```bash
+git clone git@github.com:cerveza-hub-1/cerveza-hub-1.git
+cd cerveza-hub-1
+```
+
+
+### Instalar MariaDB
+
+Si ya tienes instalada MariaDB puedes omitir este paso. MariaDB se necesita como base de datos relacional para la aplicación.
+
+#### Instalar paquete oficial
+
+MariaDB está disponible en los repositorios oficiales de Ubuntu:
+
+```bash
+sudo apt install mariadb-server -y
+```
+
+#### Iniciar el servicio de MariaDB
+
+```bash
+sudo systemctl start mariadb
+```
+
+#### Configurar MariaDB
+
+Se recomienda ejecutar el script de seguridad inicial:
+
+```bash
+sudo mysql_secure_installation
+```
+
+Valores recomendados durante la configuración:
+
+* **Enter current password for root (enter for none):** (enter)
+* **Switch to unix_socket authentication [Y/n]:** `y`
+* **Change the root password? [Y/n]:** `y`
+
+  * New password: `uvlhubdb_root_password`
+  * Re-enter new password: `uvlhubdb_root_password`
+* **Remove anonymous users? [Y/n]:** `y`
+* **Disallow root login remotely? [Y/n]:** `y`
+* **Remove test database and access to it? [Y/n]:** `y`
+* **Reload privilege tables now? [Y/n]:** `y`
+
+#### Configurar bases de datos y usuarios
+
+Accede a la consola de MariaDB:
+
+```bash
+sudo mysql -u root -p
+```
+
+Introduce `uvlhubdb_root_password` como contraseña de root y ejecuta:
+
+```sql
+CREATE DATABASE uvlhubdb;
+CREATE DATABASE uvlhubdb_test;
+CREATE USER 'uvlhubdb_user'@'localhost' IDENTIFIED BY 'uvlhubdb_password';
+GRANT ALL PRIVILEGES ON uvlhubdb.* TO 'uvlhubdb_user'@'localhost';
+GRANT ALL PRIVILEGES ON uvlhubdb_test.* TO 'uvlhubdb_user'@'localhost';
+FLUSH PRIVILEGES;
+EXIT;
+```
+
+### Configurar entorno de la aplicación
+
+#### Variables de entorno
+
+Crea un archivo `.env` en la ruta del proyecto que contenga la siguiente información
+
+```bash
+FLASK_APP_NAME="UVLHUB.IO(dev)"
+FLASK_ENV=development
+DOMAIN=localhost:5000
+MARIADB_HOSTNAME=localhost
+MARIADB_PORT=3306
+MARIADB_DATABASE=uvlhubdb
+MARIADB_TEST_DATABASE=uvlhubdb_test
+MARIADB_USER=uvlhubdb_user
+MARIADB_PASSWORD=uvlhubdb_password
+MARIADB_ROOT_PASSWORD=uvlhubdb_root_password
+WORKING_DIR=""
+FERNET_KEY="lhvpygor43DhenxDWQkWfcWRUcuicXIBUQytyqDmZKY="
+FAKENODO_URL="http://localhost:5000/fakenodo/api/records"
+```
+
+#### Ignorar módulo de webhook
+
+El módulo webhook solo se utiliza en despliegues Docker de preproducción. Para evitar problemas:
+
+```bash
+echo "webhook" > .moduleignore
+```
+
+### Instalar dependencias
+
+#### Crear y activar entorno virtual
+
+```bash
+sudo apt install python3.12-venv
+python3.12 -m venv venv
+source venv/bin/activate
+```
+
+#### Instalar dependencias de Python
+
+Actualizar pip y luego instalar dependencias:
+
+```bash
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+### Script de post-instalación para descargar rescursos de PLN
+
+Este script es necesario para la ejecución de la aplicación ya que descarga los corpus necesarios de NTLK usados en la aplicación.
+
+```bash
+python scripts/download_nlp_resources.py
+```
+
+#### Instalar dependencias en modo editable (Rosemary)
+
+Rosemary es una herramienta CLI de desarrollo. Para instalarla en modo editable:
+
+```bash
+pip install -e ./
+```
+
+Verifica la instalación ejecutando:
+
+```bash
+rosemary
+```
+
+## Ejecutar la aplicación
+
+### Aplicar migraciones
+
+```bash
+flask db upgrade
+```
+
+### Población de base de datos
+
+Para generar datos de prueba:
+
+```bash
+rosemary db:seed
+```
+
+### Ejecutar servidor de desarrollo Flask
+
+Por defecto, la aplicación se ejecuta en el puerto 5000:
+
+```bash
+flask run --host=0.0.0.0 --reload --debug
+```
+
+Sí has seguido los pasos podrás ver tu aplicación desplegada en: http://localhost:5000 
+
+### Referencias de instalación
+
+Este manual de instalación se ha seguido según las directrices originales de instalación proporcionadas por la [guía de instalación de uvlhub](https://docs.uvlhub.io/installation/manual_installation) con respectivos cambios para el correcto funcionamiento de cerveza-hub-1.
+
+
+## 6.2 Entornos de desarrollo alternativos
+
+Por otro lado tambien se puede trabajar en el desarrollo del proyecto a través del despliegue de contenedores docker siguiendo las directrices indicadas en [Configuración docker en local](https://github.com/cerveza-hub-1/cerveza-hub-1/wiki/Configuraci%C3%B3n-de-contenedores-docker-para-ejecuci%C3%B3n-en-local)
 
 ### Ejercicio de propuesta de cambio
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
