@@ -1,0 +1,141 @@
+<!-- _sidebar.md -->
+<div align="center">
+
+#### Documentación del Proyecto
+
+</div>
+
+---
+
+<details>
+<summary>🏠 <a href="Home">Inicio</a></summary>
+
+- [Bienvenida](Home#bienvenida)
+- [Miembros del equipo](Home#miembros-del-equipo)
+- [Links de interés](Home#links-de-interés)
+
+</details>
+
+<details>
+<summary>📄 <a href="Documento-del-proyecto">Documento del Proyecto</a></summary>
+
+- [Indicadores del proyecto](Documento-del-proyecto#1-indicadores-del-proyecto)
+- [Integración con otros equipos](Documento-del-proyecto#2-integración-con-otros-equipos)
+- [Resumen ejecutivo](Documento-del-proyecto#3-resumen-ejecutivo)
+- [Descripción del sistema](Documento-del-proyecto#4-descripción-del-sistema)
+   - [Metodología](Documento-del-proyecto#41-metodología)
+   - [Políticas del equipo](Documento-del-proyecto#42-políticas-del-equipo)
+      - [Política de Issues](Documento-del-proyecto#421-política-de-issues)
+        - [Incidencia técnica](Documento-del-proyecto#incidencia-técnica)
+        - [Solicitud de cambio](Documento-del-proyecto#solicitud-de-cambio)
+        - [Issue interna](Documento-del-proyecto#issue-interna)
+        - [Consulta general](Documento-del-proyecto#consulta-general)
+     - [Política de ramas](Documento-del-proyecto#422-política-de-ramas)
+        - [Ramas principales](Documento-del-proyecto#ramas-principales)
+        - [Ramas de funcionalidad](Documento-del-proyecto#ramas-de-funcionalidad)
+     - [Política de commits](Documento-del-proyecto#423-política-de-commits)
+        - [Estructura de los commits](Documento-del-proyecto#estructura-de-los-commits)
+        - [Tipos de commits](Documento-del-proyecto#tipos-de-commits)
+   - [Relación con los subsistemas](Documento-del-proyecto#43-relación-con-los-subsistemas)
+   - [Cambios realizados](Documento-del-proyecto#44-cambios-realizados)
+- [Visión global del proceso](Documento-del-proyecto#visión-global-del-proceso-de-desarrollo)
+- [Entorno de desarrollo](Documento-del-proyecto#entorno-de-desarrollo)
+- [Ejercicio de propuesta de cambio](Documento-del-proyecto#ejercicio-de-propuesta-de-cambio)
+- [Conclusiones y trabajo futuro](Documento-del-proyecto#conclusiones-y-trabajo-futuro)
+
+</details>
+
+<details>
+<summary>📓 <a href="Diario-del-equipo">Diario del Equipo</a></summary>
+
+- [Miembros del grupo](Diario-del-equipo#miembros-del-grupo)
+- [Resumen de reuniones](Diario-del-equipo#resumen-de-total-de-reuniones-empleadas-en-el-equipo)
+- [Actas de acuerdos importantes](Diario-del-equipo#actas-de-acuerdos-de-las-reuniones-en-las-que-se-tomaron-decisiones-importantes)
+  - [📄 ACTA 2025-01](Diario-del-equipo#acta-2025-01)
+  - [📄 ACTA 2025-02](Diario-del-equipo#acta-2025-02)
+  - [📄 ACTA 2025-03](Diario-del-equipo#acta-2025-03)
+  - [📄 ACTA 2025-04](Diario-del-equipo#acta-2025-04)
+  - [📄 ACTA 2025-05](Diario-del-equipo#acta-2025-05)
+
+</details>
+
+
+<details>
+<summary>⚙️ <a href="Configuración-de-contenedores-docker-para-ejecución-en-local">Configuración Docker Local</a></summary>
+
+  - [Configuración del archivo .env](Configuración-de-contenedores-docker-para-ejecución-en-local#1-configuración-del-archivo-envdockerexample)
+  - [Creación y levantamiento](Configuración-de-contenedores-docker-para-ejecución-en-local#2-creación-y-levantamiento-de-contenedores)
+     - [Crear contenedores](Configuración-de-contenedores-docker-para-ejecución-en-local#crear-los-contenedores)
+     - [Levantar contenedores](Configuración-de-contenedores-docker-para-ejecución-en-local#levantar-los-contenedores)
+  - [Acceso a la aplicación](Configuración-de-contenedores-docker-para-ejecución-en-local#3-acceso-a-la-aplicación-en-local)
+
+</details>
+
+<details>
+<summary>💻 <a href="Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local">Configuración Vagrant</a></summary>
+
+- [Preparación del entorno](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#1-preparación-del-entorno-local)
+  - [Configuración .env](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#11-configuración-del-archivo-env)
+- [Creación de VM](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#2-creación-y-aprovisionamiento-de-la-vm)
+  - [Levantar VM](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#21-levantar-y-aprovisionar-la-vm)
+  - [Reaprovisionamiento](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#22-reaprovisionamiento)
+- [Solución de errores](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#3-solución-de-errores-críticos-del-host-vmxkvm)
+- [Acceso a la aplicación](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local#4-acceso-a-la-aplicación-en-local)
+
+</details>
+
+<details>
+<summary>🔧 <a href="Configuración-del-hook-de-commits-Conventional-Commits">Hook de Commits</a></summary>
+
+
+</details>
+
+
+<details>
+<summary>⚡ <a href="CI-CD">CI CD</a></summary>
+
+- [Introducción general](CI-CD#introducción-general)
+- [Variables y acciones comunes relevantes](CI-CD#variables-y-acciones-comunes-relevantes)
+- [Descripción específica de cada workflow](CI-CD#descripción-específica-de-cada-workflow)
+  - [CI_pytest.yml](CI-CD#ci_pytestyml)
+  - [CI_lint.yml](CI-CD#ci_lintyml)
+  - [CI_codacy.yml](CI-CD#ci_codacymyml)
+  - [CI_ansible.yml](CI-CD#ci_ansiblemyml)
+- [Conclusión](CI-CD#conclusión)
+
+</details>
+
+<details>
+<summary>🏷️ <a href="Workflow-Release-and-Tag">Workflow Release and Tag</a></summary>
+
+- [Funcionamiento](Workflow-Release-and-Tag#funcionamiento)
+  - [Trigger del workflow](Workflow-Release-and-Tag#trigger-del-workflow)
+  - [Versionado](Workflow-Release-and-Tag#versionado)
+
+</details>
+
+</details>
+
+<details>
+<summary>✅ <a href="Tests-realizados-por-el-equipo">Tests Realizados por el equipo</a></summary>
+
+- [👤 Cristina Fernández Chica](Tests-realizados-por-el-equipo#cristina-fernández-chica)
+- [👤 Ángel Amo Sánchez](Tests-realizados-por-el-equipo#ángel-amo-sánchez)
+
+</details>
+
+</details>
+
+---
+
+<div align="center">
+
+ 🍺 **Cerveza Hub 1**
+
+[![Aplicación desplegada](https://img.shields.io/badge/Alhambra1925-blue)](https://cerveza-hub-latest.onrender.com/)
+[![Preproducción](https://img.shields.io/badge/preproducción-primary)](https://cerveza-hub-1.onrender.com/)
+[![Imagen Docker](https://img.shields.io/badge/docker-orange)](https://hub.docker.com/r/ivamirbal/cerveza-hub/tags)
+
+<small>
+📥<a href="https://docs.google.com/forms/d/e/1FAIpQLScwQkqQGxynOu-uB2ipcGayPQxH8K4aOa9jgo-Pb96t1WEEUg/viewform">Solicitud de cambio</a>
+</div>
