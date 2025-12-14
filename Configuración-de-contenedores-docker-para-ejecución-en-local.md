@@ -42,4 +42,4 @@ docker compose -f ./docker/docker-compose.dev.yml up
 
 ## 3. Acceso a la aplicación en local
 
-Una vez levantados los contenedores, utiliza la **segunda URL indicada por la aplicación** para poder trabajar con ella en tu entorno local.
+Una vez levantados los contenedores, la aplicación debería estar desplegada en http://172.19.0.6:5000.
