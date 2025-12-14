@@ -85,14 +85,14 @@
 </details>
 
 <details>
-<summary>🔧 <a href="Configuración-del-hook-de-commits-(Conventional-Commits)">Hook de Commits</a></summary>
+<summary>⌨️ <a href="Configuración-del-hook-de-commits-(Conventional-Commits)">Hook de Commits</a></summary>
 
 
 </details>
 
 
 <details>
-<summary>⚡ <a href="CI-CD">CI CD</a></summary>
+<summary>🔁 <a href="CI-CD">CI CD</a></summary>
 
 - [Introducción general](CI-CD#introducción-general)
 - [Variables y acciones comunes relevantes](CI-CD#variables-y-acciones-comunes-relevantes)
