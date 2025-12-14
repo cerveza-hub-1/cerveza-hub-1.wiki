@@ -14,9 +14,11 @@
 5. [Visión global del proceso de desarrollo](#5-visión-global-del-proceso-de-desarrollo)
    - 5.1 [Solicitud del cambio](#51-solicitud-del-cambio)
    - 5.2 [Flujo de trabajo](#52-flujo-de-trabajo)
-   - 5.3 [Implementación del cambio](#52-implementación-del-cambio)
-   - 5.4 [Ejemplo aplicado](#52-ejemplo-aplicado)
-
+   - 5.3 [Implementación del cambio](#53-implementación-del-cambio)
+   - 5.4 [Ejemplo aplicado](#54-ejemplo-aplicado)
+6. [Entorno de desarrollo](#6-entorno-de-desarrollo)
+   - 6.1 [Entorno de desarrollo usando flask](#61-entorno-de-desarrollo-usando-flask)
+   - 6.2 [Entornos de desarrollo alternativos](#62-entornos-de-desarrollo-alternativos)
 
 ---
 
