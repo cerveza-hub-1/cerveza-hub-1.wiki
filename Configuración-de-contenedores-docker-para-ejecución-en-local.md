@@ -24,21 +24,14 @@ FAKENODO_URL="http://localhost:5000/fakenodo/api/records"
 
 ## 2. Creación y levantamiento de contenedores
 
-Con Docker instalado, se deben ejecutar los siguientes comandos:
+Con Docker instalado, se deben ejecutar el siguiente comando:
 
-### Crear los contenedores
-
-```bash
-docker compose -f ./docker/docker-compose.dev.yml build
-```
-
-### Levantar los contenedores
+### Construir y levantar los contenedores
 
 ```bash
-docker compose -f ./docker/docker-compose.dev.yml up
+docker compose -f ./docker/docker-compose.dev.yml up --build
 ```
 
----
 
 ## 3. Acceso a la aplicación en local
 
