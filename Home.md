@@ -6,12 +6,14 @@
 
 # Miembros del equipo
 
-- [Aguilar Morcillo, Marta](https://github.com/MartaAguilarMorcillo)
-- [Amo Sánchez, Ángel](https://github.com/AngelAmoSanchez)
-- [Chávez Malavé, Luis Emmanuel](https://github.com/luisemmanuelchavezm)
-- [Fernández Chica, Cristina](https://github.com/Cristinafernandezchica)
-- [Gutiérrez González, Candela Jazmín](https://github.com/candeegtz)
-- [Miranda Balastegui, Iván](https://github.com/Ivanmbus)
+| Miembro | Implicación |
+|--------|-------------|
+| [Aguilar Morcillo, Marta](https://github.com/MartaAguilarMorcillo) | [10] |
+| [Amo Sánchez, Ángel](https://github.com/AngelAmoSanchez) | [10] |
+| [Chávez Malavé, Luis Emmanuel](https://github.com/luisemmanuelchavezm) | [10] |
+| [Fernández Chica, Cristina](https://github.com/Cristinafernandezchica) | [10] |
+| [Gutiérrez González, Candela Jazmín](https://github.com/candeegtz) | [10] |
+| [Miranda Balastegui, Iván](https://github.com/Ivanmbus) | [10] |
 
 # Links de interés
 
