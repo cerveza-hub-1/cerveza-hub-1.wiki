@@ -14,6 +14,7 @@
 5. [Visión global del proceso de desarrollo](#5-visión-global-del-proceso-de-desarrollo)
    - 5.1 [Solicitud del cambio](#51-solicitud-del-cambio)
    - 5.2 [Flujo de trabajo](#52-flujo-de-trabajo)
+   - 5.3 [Implementación del cambio](#52-implementación-del-cambio)
    - 5.4 [Ejemplo aplicado](#52-ejemplo-aplicado)
 
 
