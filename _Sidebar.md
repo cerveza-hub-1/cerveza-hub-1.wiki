@@ -61,7 +61,9 @@
   - [📄 ACTA 2025-03](Diario-del-equipo#acta-2025-03)
   - [📄 ACTA 2025-04](Diario-del-equipo#acta-2025-04)
   - [📄 ACTA 2025-05](Diario-del-equipo#acta-2025-05)
-
+  - [📄 ACTA 2025-06](Diario-del-equipo#acta-2025-06)
+  - [📄 ACTA 2025-07](Diario-del-equipo#acta-2025-07)
+  - [📄 ACTA 2025-08](Diario-del-equipo#acta-2025-08)
 </details>
 
 
