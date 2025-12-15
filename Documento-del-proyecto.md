@@ -27,7 +27,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Work Item | Dificultad
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- |  ------------- | 
-[Aguilar Morcillo, Marta](https://github.com/MartaAguilarMorcillo)| 50 | 18 | YY | 21 | 8 | Añadir comentarios en datasets (WIs 101) | Low |
+[Aguilar Morcillo, Marta](https://github.com/MartaAguilarMorcillo)| 50 | 18 | 1090 | 21 | 8 | Añadir comentarios en datasets (WIs 101) | Low |
 [Amo Sánchez, Ángel](https://github.com/AngelAmoSanchez) | 50 | 30 | 2266 | 73 | 6 | Habilitar Doble Factor de Autenticación (2FA) | High |
 [Chávez Malavé, Luis Emmanuel](https://github.com/luisemmanuelchavezm) | 50 | 35 | 3002 | 40 | 8 | Buscador avanzado de datasets (WIs 83) y New datatype | Medium y Mandatory, repectivamente |
 [Fernández Chica, Cristina](https://github.com/Cristinafernandezchica) | 50 | 30 | 2944 | 60 | 8 | Ver perfil de usuario (WIs 69) y Fakenodo | Low y Mandatory, repectivamente |
