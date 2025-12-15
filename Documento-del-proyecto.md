@@ -19,7 +19,7 @@
 6. [Entorno de desarrollo](#6-entorno-de-desarrollo)
    - 6.1 [Entorno de desarrollo usando flask](#61-entorno-de-desarrollo-usando-flask)
    - 6.2 [Entornos de desarrollo alternativos](#62-entornos-de-desarrollo-alternativos)
-7. [Conclusiones y trabajo futro](#6-conclusiones-y-trbajo-futuro)
+7. [Conclusiones y trabajo futuro](#7-conclusiones-y-trabajo-futuro)
 
 ---
 
@@ -564,3 +564,4 @@ En cuanto a futuras mejoras, a continuación se mencionan algunas de ellas:
 * **Sistema de notificaciones**: Posibilidad de activar notificaciones por email o a través de la propia web para que te notifique de un númeor elevado de visualizaciones o descargas, o cuando comentan en alguno de tus datasets o te responden.
 * **Edición de datasets**: Permitir la edición de datasets por si se ha cometido algún fallo en la creación, o para añadir nuevos archivos en un futuro.
 * **Dashboard para análisis**: Incluir un dashboard para los usuarios que incluyan las métricas de visualizaciones y descargas de sus datasets, puediendo comprobar cuáles tienen mayor interés.
+* **Modificar el README**: Modificar el README.md del proyecto para ponerlo en consonancia con la documentación del proyecto.
