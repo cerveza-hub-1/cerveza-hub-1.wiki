@@ -18,6 +18,7 @@ MARIADB_ROOT_PASSWORD=root_password
 WORKING_DIR=/app/
 FERNET_KEY="lhvpygor43DhenxDWQkWfcWRUcuicXIBUQytyqDmZKY="
 FAKENODO_URL="http://localhost:5000/fakenodo/api/records"
+PYTHONPATH=.
 ```
 
 ---
