@@ -20,7 +20,7 @@ Asignatura: Evolución y gestión de la configuración
 - Total de reuniones presenciales: 2  
 - Total de reuniones virtuales: 6
 - Tiempo total en reuniones presenciales: 4 horas.  
-- Tiempo total en reuniones virtuales: 4 hora.
+- Tiempo total en reuniones virtuales: 4 horas.
 
 ---
 
