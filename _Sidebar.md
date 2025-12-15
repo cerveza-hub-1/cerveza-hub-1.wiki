@@ -38,10 +38,15 @@
         - [Tipos de commits](Documento-del-proyecto#tipos-de-commits)
    - [Relación con los subsistemas](Documento-del-proyecto#43-relación-con-los-subsistemas)
    - [Cambios realizados](Documento-del-proyecto#44-cambios-realizados)
-- [Visión global del proceso](Documento-del-proyecto#visión-global-del-proceso-de-desarrollo)
-- [Entorno de desarrollo](Documento-del-proyecto#entorno-de-desarrollo)
-- [Ejercicio de propuesta de cambio](Documento-del-proyecto#ejercicio-de-propuesta-de-cambio)
-- [Conclusiones y trabajo futuro](Documento-del-proyecto#conclusiones-y-trabajo-futuro)
+- [Visión global del proceso](Documento-del-proyecto#5-visión-global-del-proceso-de-desarrollo)
+   - [Solicitud del cambio](Documento-del-proyecto##51-solicitud-del-cambio)
+   - [Flujo de trabajo](Documento-del-proyecto##52-flujo-de-trabajo)
+   - [Implementación del cambio](Documento-del-proyecto##53-implementación-del-cambio)
+   - [Ejemplo aplicado](Documento-del-proyecto##54-ejemplo-aplicado)
+- [Entorno de desarrollo](Documento-del-proyecto#6-entorno-de-desarrollo)
+   - [Entorno de desarrollo usando flask](Documento-del-proyecto#61-entorno-de-desarrollo-usando-flask)
+   - [Entornos de desarrollo alternativos](Documento-del-proyecto#62-entornos-de-desarrollo-alternativos)
+- [Conclusiones y trabajo futuro](Documento-del-proyecto#7-conclusiones-y-trabajo-futuro)
 
 </details>
 
