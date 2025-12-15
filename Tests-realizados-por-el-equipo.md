@@ -44,3 +44,12 @@ Datasets recomendados | 1 | Locust |
 Ranking dataset | 8 | Unitarios y de Integración | 
 Ranking dataset | 1 | Selenium | 
 **TOTAL** | 9  | Módulo Dataset |  
+
+
+## Luis Emmanuel Chávez Malavé
+
+|Funcionalidad | Número de Tests | Tipos de Test | 
+------------- | ------------- | ------------- |
+Ranking dataset | x | x | 
+Ranking dataset | x | x | 
+**TOTAL** | x  | x |  
