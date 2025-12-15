@@ -127,6 +127,9 @@
 - [👤 Cristina Fernández Chica](Tests-realizados-por-el-equipo#cristina-fernández-chica)
 - [👤 Ángel Amo Sánchez](Tests-realizados-por-el-equipo#ángel-amo-sánchez)
 - [👤 Marta Aguilar Morcillo](Tests-realizados-por-el-equipo#marta-aguilar-morcillo)
+- [👤 Candela Jazmín Gutiérrez González](Tests-realizados-por-el-equipo#candela-jazmín-gutiérrez-gonzález)
+- [👤 Iván Miranda Balastegui](Tests-realizados-por-el-equipo#iván-miranda-balastegui)
+- [👤 Luis Emmanuel Chávez Malavé](Tests-realizados-por-el-equipo#luis-emmanuel-chávez-malavé)
 
 </details>
 
