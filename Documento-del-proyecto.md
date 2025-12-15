@@ -460,6 +460,7 @@ MARIADB_ROOT_PASSWORD=uvlhubdb_root_password
 WORKING_DIR=""
 FERNET_KEY="lhvpygor43DhenxDWQkWfcWRUcuicXIBUQytyqDmZKY="
 FAKENODO_URL="http://localhost:5000/fakenodo/api/records"
+PYTHONPATH=.
 ```
 
 #### Ignorar módulo de webhook
