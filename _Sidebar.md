@@ -98,15 +98,24 @@
 
 <details>
 <summary>🔁 <a href="CI-CD">CI CD</a></summary>
-
-- [Introducción general](CI-CD#introducción-general)
-- [Variables y acciones comunes relevantes](CI-CD#variables-y-acciones-comunes-relevantes)
-- [Descripción específica de cada workflow](CI-CD#descripción-específica-de-cada-workflow)
-  - [CI_pytest.yml](CI-CD#ci_pytestyml)
-  - [CI_lint.yml](CI-CD#ci_lintyml)
-  - [CI_codacy.yml](CI-CD#ci_codacymyml)
-  - [CI_ansible.yml](CI-CD#ci_ansiblemyml)
-- [Conclusión](CI-CD#conclusión)
+- [CI](CI-CD#CI-del-proyecto)
+  - [Introducción general](CI-CD#introducción-general)
+  - [Variables y acciones comunes relevantes](CI-CD#variables-y-acciones-comunes-relevantes)
+  - [Descripción específica de cada workflow](CI-CD#descripción-específica-de-cada-workflow)
+    - [CI_pytest.yml](CI-CD#ci_pytestyml)
+    - [CI_lint.yml](CI-CD#ci_lintyml)
+    - [CI_codacy.yml](CI-CD#ci_codacymyml)
+    - [CI_ansible.yml](CI-CD#ci_ansiblemyml)
+  - [Conclusión](CI-CD#conclusión)
+- [CD](CI-CD#CD-del-proyecto)
+  - [Introducción general](CI-CD#introducción-general-1)
+  - [Variables y acciones comunes relevantes](CI-CD#variables-y-acciones-comunes-relevantes-1)
+  - [Descripción específica de cada workflow](CI-CD#descripción-específica-de-cada-workflow-1)
+    - [CD_preproducción.yml](CI-CD#cd_preproducciónyml)
+    - [CD_dockerhub.yml](CI-CD#cd_dockerhubyml)
+    - [CD_render.yml](CI-CD#cd_renderyml)
+    - [CD_release.yml](CI-CD#cd_releaseyml)
+  - [Conclusión](CI-CD#conclusión-1)
 
 </details>
 
