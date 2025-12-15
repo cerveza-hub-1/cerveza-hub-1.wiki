@@ -98,6 +98,7 @@
 
 <details>
 <summary>🔁 <a href="CI-CD">CI CD</a></summary>
+
 - [CI](CI-CD#CI-del-proyecto)
   - [Introducción general](CI-CD#introducción-general)
   - [Variables y acciones comunes relevantes](CI-CD#variables-y-acciones-comunes-relevantes)
