@@ -212,7 +212,7 @@ Todos los workflows de CD se disparan **únicamente tras la finalización satisf
 
 ## Descripción específica de cada workflow
 
-### `Preproduction deploy`
+### `CD_preproduccion.yml`
 
 ### Descripción general
 
@@ -240,7 +240,7 @@ Disponer de un entorno intermedio donde validar la aplicación ya integrada, red
 
 ---
 
-### `Publish image in Docker Hub`
+### `CD_dockerhub.yml`
 
 ### Descripción general
 
@@ -271,7 +271,7 @@ Garantizar que cada versión desplegada en producción corresponde a una imagen 
 
 ---
 
-### `Deploy to Render`
+### `CD_render.yml`
 
 ### Descripción general
 
@@ -299,7 +299,7 @@ Automatizar el despliegue a producción reduciendo errores manuales y asegurando
 
 ---
 
-### `Tag`
+### `CD_release.yml`
 
 ### Descripción general
 
