@@ -136,14 +136,14 @@
 <details>
 <summary>🤖 <a href="Declaración-de-uso-de-IA">Declaración de Uso de IA</a></summary>
 
-- [Introducción](Declaración-de-Uso-de-Inteligencia-Artificial#introducción)
-- [Ámbitos de uso](Declaración-de-Uso-de-Inteligencia-Artificial#ámbitos-de-uso)
-  - [Redacción en Markdown](Declaración-de-Uso-de-Inteligencia-Artificial#1-redacción-de-documentación-en-formato-markdown)
-  - [Estructuración de documentos](Declaración-de-Uso-de-Inteligencia-Artificial#2-estructuración-de-documentos)
-  - [Resolución de errores](Declaración-de-Uso-de-Inteligencia-Artificial#3-resolución-de-errores-de-funcionalidades)
-  - [Comprensión de fallos](Declaración-de-Uso-de-Inteligencia-Artificial#4-comprensión-y-análisis-de-fallos)
-  - [Diseño de tests](Declaración-de-Uso-de-Inteligencia-Artificial#5-diseño-de-pruebas-y-tests)
-- [Consideraciones finales](Declaración-de-Uso-de-Inteligencia-Artificial#consideraciones-finales)
+- [Introducción](Declaración-de-Uso-de-IA#introducción)
+- [Ámbitos de uso](Declaración-de-Uso-de-IA#ámbitos-de-uso)
+  - [Redacción en Markdown](Declaración-de-Uso-de-IA#1-redacción-de-documentación-en-formato-markdown)
+  - [Estructuración de documentos](Declaración-de-Uso-de-IA#2-estructuración-de-documentos)
+  - [Resolución de errores](Declaración-de-Uso-de-IA#3-resolución-de-errores-de-funcionalidades)
+  - [Comprensión de fallos](Declaración-de-Uso-de-IA#4-comprensión-y-análisis-de-fallos)
+  - [Diseño de tests](Declaración-de-Uso-de-IA#5-diseño-de-pruebas-y-tests)
+- [Consideraciones finales](Declaración-de-Uso-de-IA#consideraciones-finales)
 
 </details>
 
