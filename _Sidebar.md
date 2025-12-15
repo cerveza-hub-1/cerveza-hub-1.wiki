@@ -143,7 +143,7 @@
 
 <div align="center">
 
-[![Aplicación desplegada](https://img.shields.io/badge/Alhambra1925-blue)](https://cerveza-hub-latest.onrender.com/)
+[![Aplicación desplegada](https://img.shields.io/badge/EstrelladelSur-blue)](https://cerveza-hub-latest.onrender.com/)
 [![Preproducción](https://img.shields.io/badge/preproducción-primary)](https://cerveza-hub-1.onrender.com/)
 [![Imagen Docker](https://img.shields.io/badge/docker-orange)](https://hub.docker.com/r/ivamirbal/cerveza-hub/tags)
 
