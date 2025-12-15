@@ -50,6 +50,10 @@ Ranking dataset | 1 | Selenium |
 
 |Funcionalidad | Número de Tests | Tipos de Test | 
 ------------- | ------------- | ------------- |
-Ranking dataset | x | x | 
-Ranking dataset | x | x | 
-**TOTAL** | x  | x |  
+advanced search dataset | 18 | Unitarios y de integracion | 
+advanced search dataset | 1 | selenium |
+advanced search dataset | 3 | locust | 
+newtype dataset | 13 | Unitarios | 
+newtype dataset | 1 | selenium | 
+newtype dataset | 4 | locust | 
+**TOTAL** | 40  | Módulo explore y Dataset |  
