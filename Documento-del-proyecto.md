@@ -19,6 +19,7 @@
 6. [Entorno de desarrollo](#6-entorno-de-desarrollo)
    - 6.1 [Entorno de desarrollo usando flask](#61-entorno-de-desarrollo-usando-flask)
    - 6.2 [Entornos de desarrollo alternativos](#62-entornos-de-desarrollo-alternativos)
+7. [Conclusiones y trabajo futro](#6-conclusiones-y-trbajo-futuro)
 
 ---
 
@@ -368,7 +369,7 @@ Los pasos para la instalación del repositorio son los siguientes:
 ```bash
 sudo apt update -y
 sudo apt upgrade -y
-````
+```
 
 ### Clonar el repositorio
 
@@ -511,15 +512,15 @@ Verifica la instalación ejecutando:
 rosemary
 ```
 
-## Ejecutar la aplicación
+### Ejecutar la aplicación
 
-### Aplicar migraciones
+#### Aplicar migraciones
 
 ```bash
 flask db upgrade
 ```
 
-### Población de base de datos
+#### Población de base de datos
 
 Para generar datos de prueba:
 
@@ -527,7 +528,7 @@ Para generar datos de prueba:
 rosemary db:seed
 ```
 
-### Ejecutar servidor de desarrollo Flask
+#### Ejecutar servidor de desarrollo Flask
 
 Por defecto, la aplicación se ejecuta en el puerto 5000:
 
@@ -537,17 +538,29 @@ flask run --host=0.0.0.0 --reload --debug
 
 Sí has seguido los pasos podrás ver tu aplicación desplegada en: http://localhost:5000 
 
-### Referencias de instalación
+#### Referencias de instalación
 
 Este manual de instalación se ha seguido según las directrices originales de instalación proporcionadas por la [guía de instalación de uvlhub](https://docs.uvlhub.io/installation/manual_installation) con respectivos cambios para el correcto funcionamiento de cerveza-hub-1.
 
 
 ## 6.2 Entornos de desarrollo alternativos
 
-Por otro lado tambien se puede trabajar en el desarrollo del proyecto a través del despliegue de contenedores docker siguiendo las directrices indicadas en [Configuración docker en local](https://github.com/cerveza-hub-1/cerveza-hub-1/wiki/Configuraci%C3%B3n-de-contenedores-docker-para-ejecuci%C3%B3n-en-local)
+Por otro lado, tambien se puede trabajar en el desarrollo del proyecto a través del despliegue de contenedores docker siguiendo las directrices indicadas en [Configuración docker en local](Configuración-de-contenedores-docker-para-ejecución-en-local)
 
-### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Además, se ofrece la posibilidad de trabajar en el desarrollo del proyecto a través de Vagrant, siguiendo las indicaciones en [Configuración de Vagrant](Configuración-de-máquina-virtual-Vagrant-para-ejecución-en-local)
 
-### Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+# 7. Conclusiones y trabajo futuro
+
+En este proyecto, hemos aprendido que es importante no solo lo que se hace, si no cómo se hace, el proceso que se sigue hasta tener una funcionalidad completamente integrada para una nueva versión de la aplicación. Hemos comprendido la importancia de seguir un proceso para la implementación de cambios en el proyecto.
+
+Una de las lecciones más importantes ha sido la comunicación continua entre los miembros del equipo. Sin una comunicación efetiva, el equipo no podría haber llegado al nivel de implementación final, comunicando de la forma más rápida posible las decisiones importantes, como la separación de los equipos. Esto ha enzeñado al equipo la importancia de mantener una organización respecto al proyecto y las comunicaciones que afectan directamente al desarrollo del mismo.
+
+También, la importancia de definir workflows que faciliten el trabajo del equipo con la automatización de múltiples procesos, permitiendo al equipo preocuparse por cuestiones más importantes.
+
+En cuanto a futuras mejoras, a continuación se mencionan algunas de ellas:
+
+* **Cambio de lengua**: Permitir a los usuarios seleccionar el lenguaje en que quieren ver la aplicación, permitiendo la accesibilidad a la aplicación de más personas.
+* **Sistema de notificaciones**: Posibilidad de activar notificaciones por email o a través de la propia web para que te notifique de un númeor elevado de visualizaciones o descargas, o cuando comentan en alguno de tus datasets o te responden.
+* **Edición de datasets**: Permitir la edición de datasets por si se ha cometido algún fallo en la creación, o para añadir nuevos archivos en un futuro.
+* **Dashboard para análisis**: Incluir un dashboard para los usuarios que incluyan las métricas de visualizaciones y descargas de sus datasets, puediendo comprobar cuáles tienen mayor interés.
