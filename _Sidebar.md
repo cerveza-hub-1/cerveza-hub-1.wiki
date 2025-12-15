@@ -134,7 +134,7 @@
 </details>
 
 <details>
-<summary>🤖 <a href="Declaración-de-Uso-de-Inteligencia-Artificial">Declaración de Uso de IA</a></summary>
+<summary>🤖 <a href="Declaración-de-uso-de-IA">Declaración de Uso de IA</a></summary>
 
 - [Introducción](Declaración-de-Uso-de-Inteligencia-Artificial#introducción)
 - [Ámbitos de uso](Declaración-de-Uso-de-Inteligencia-Artificial#ámbitos-de-uso)
